@@ -106,3 +106,11 @@ def test_proxima_ocorrencia_ja_passou_pula_pro_ano_que_vem():
 def test_proxima_ocorrencia_e_hoje_mesmo_conta_como_nao_passou():
     hoje = datetime.date(2026, 11, 17)
     assert calcular_proxima_ocorrencia(11, 17, hoje=hoje) == datetime.date(2026, 11, 17)
+
+
+def test_proxima_ocorrencia_ja_passou_pula_pro_ano_que_vem_outro_feriado():
+    # Caso real que motivou isso: "Santos Reis" (6 de janeiro) gerado em
+    # novembro de 2026 tem que citar 2027, não repetir 2026 (já passou) e
+    # muito menos um ano antigo qualquer.
+    hoje = datetime.date(2026, 11, 13)
+    assert calcular_proxima_ocorrencia(1, 6, hoje=hoje) == datetime.date(2027, 1, 6)
