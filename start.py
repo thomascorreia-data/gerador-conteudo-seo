@@ -4,7 +4,7 @@ Liga a API e já abre a interface no navegador — um comando só.
 Uso:
     python start.py
 
-Isso substitui rodar "uvicorn api.app:app --reload --port 8001" manualmente
+Isso substitui rodar "uvicorn api.app:app --reload --port 8742" manualmente
 e depois abrir o navegador na mão. Pra encerrar tudo, é só apertar Ctrl+C
 nesta janela do terminal (isso derruba a API também).
 
@@ -17,7 +17,7 @@ import sys
 import time
 import webbrowser
 
-PORTA = 8000
+PORTA = 8742
 URL_APP = f"http://127.0.0.1:{PORTA}/interface/gerador-json.html"
 
 

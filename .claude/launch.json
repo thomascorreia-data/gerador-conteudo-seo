@@ -4,8 +4,8 @@
     {
       "name": "prensa-api",
       "runtimeExecutable": "venv/bin/python",
-      "runtimeArgs": ["-m", "uvicorn", "api.app:app", "--port", "8000"],
-      "port": 8000
+      "runtimeArgs": ["-m", "uvicorn", "api.app:app", "--port", "8742"],
+      "port": 8742
     }
   ]
 }

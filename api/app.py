@@ -5,13 +5,13 @@ cliente) sem precisar rodar o script Python manualmente a cada vez.
 
 Como rodar:
     pip install fastapi uvicorn
-    uvicorn api:app --reload --port 8000
+    uvicorn api:app --reload --port 8742
 
 Depois disso, a API fica disponível em:
-    http://127.0.0.1:8000/normalizar   (POST)
+    http://127.0.0.1:8742/normalizar   (POST)
 
 Documentação automática (Swagger) em:
-    http://127.0.0.1:8000/docs
+    http://127.0.0.1:8742/docs
 """
 
 from typing import Any, Dict, List
