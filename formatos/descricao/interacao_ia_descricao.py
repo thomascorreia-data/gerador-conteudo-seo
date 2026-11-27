@@ -128,8 +128,18 @@ def gerar_texto_bruto(
         )
     else:
         data_calculada_texto = (
-            "DATA EXATA CALCULADA: não disponível pra este feriado — NÃO cite nenhum "
-            "ano/dia específico, só explique a regra/período em que ele costuma cair."
+            "DATA EXATA CALCULADA: não disponível pra este feriado (não está na tabela "
+            "verificada) — NÃO cite o ANO (isso o modelo não tem como calcular direito), "
+            "mas se você souber o DIA e o MÊS exatos desse feriado (fato de calendário, "
+            "não arredonde nem seja vago com isso), cite-os no parágrafo 2 como um FATO "
+            "RECORRENTE, não como a próxima ocorrência específica — ex: \"esse feriado é "
+            "celebrado todos os anos em 17 de novembro\" ou \"ocorre sempre no dia 17 de "
+            "novembro\", NUNCA no formato \"a próxima celebração será em 17 de novembro\" "
+            "(esse formato implica um ano específico que não temos, e soa estranho/"
+            "incompleto sem ele). Sem citar nenhum ano específico. NÃO escreva de forma "
+            "vaga tipo \"não há um dia específico definido\" ou só \"geralmente em agosto\" "
+            "se você sabe o dia exato — só fique vago (explicando só a regra/período) se "
+            "você REALMENTE não souber o dia e mês exatos."
         )
 
     prompt = dados_tom["template"].format(

@@ -5,9 +5,10 @@ e respostas, humaniza e revisa — voltando pra geração se algum revisor
 reprovar, até um teto de tentativas.
 
 Geração (nó "gerar") muda de estratégia por foco:
-  - foco "geral": usa o sistema híbrido de base_empresas_faq.py — parte
-    das perguntas vem de um banco pronto (as universais sobre a Buser,
-    sem custo de IA), só a parte específica da empresa é gerada, na
+  - foco "geral": usa o sistema híbrido de base_empresas_faq.py (categoria
+    "empresa") ou base_feriados_faq.py (categoria "feriado") — parte das
+    perguntas vem de um banco pronto (as universais sobre a Buser, sem
+    custo de IA), só a parte específica da empresa/feriado é gerada, na
     proporção de 1 gerada a cada 6 pedidas.
   - foco "compra"/"regras": 100% gerado por IA, filtrado pelo assunto
     pedido (o banco pronto não serve aqui — ele não cobre "regras").
@@ -27,8 +28,9 @@ aqui o "tema" É o link (ver transformacaoJson.py: no FAQ não tem campo de
 link separado). Por isso a classificação aqui olha a ESTRUTURA da própria
 URL (subdomínio próprio vs caminho em www.buser.com.br), não precisa de
 IA pra isso — é um sinal bem mais confiável que adivinhar pelo nome.
-Só "empresa" tem gerador de FAQ implementado; as outras categorias são
-reconhecidas (pra dar um erro claro) mas ainda não geram nada.
+"Empresa" e "feriado" têm gerador de FAQ implementado; as outras
+categorias são reconhecidas (pra dar um erro claro) mas ainda não geram
+nada.
 """
 
 import json
@@ -39,6 +41,7 @@ from urllib.parse import urlparse
 from langgraph.graph import StateGraph, END
 
 from base_empresas_faq import montar_faq_empresa
+from base_feriados_faq import montar_faq_feriado
 from base_faq import coletar_faq
 from interacao_ia_faq import (
     gerar_faq_bruto,
@@ -69,9 +72,10 @@ def classificar_tema_faq(link: str) -> str:
     - "www.buser.com.br/destinos/<cidade>-<uf>" -> "cidade"
     - "www.buser.com.br/onibus/..." (rota entre duas cidades) -> "rota"
     - "www.buser.com.br/pontos/..." (ponto de embarque) -> "ponto_embarque"
+    - "www.buser.com.br/feriados/<code>" -> "feriado"
     - qualquer outra coisa -> "desconhecida"
 
-    Só "empresa" tem gerador de FAQ implementado por enquanto (ver
+    "empresa" e "feriado" têm gerador de FAQ implementado (ver
     _rotear_por_categoria) — as outras ficam reconhecidas, pra dar um erro
     claro, mas ainda não implementado."""
     resultado = urlparse((link or "").strip())
@@ -85,6 +89,7 @@ def classificar_tema_faq(link: str) -> str:
             "destinos": "cidade",
             "onibus": "rota",
             "pontos": "ponto_embarque",
+            "feriados": "feriado",
         }.get(primeiro_segmento, "desconhecida")
 
     if PADRAO_SUBDOMINIO_EMPRESA.match(dominio):
@@ -142,7 +147,12 @@ def _perguntas_meta(perguntas: list) -> list:
 
 
 FOCO_DESCRICAO_CURTA = {
-    "geral": "sem restrição de assunto — qualquer pergunta relacionada à empresa/Buser vale",
+    "geral": (
+        "sem restrição de assunto — qualquer pergunta relacionada à Buser (como "
+        "comprar, cancelar, atendimento) OU ao assunto específico da página (ex: "
+        "a empresa, se for página de empresa; o feriado em si — origem, data, "
+        "tradições — se for página de feriado) vale"
+    ),
     "compra": (
         "só compra, reserva, pagamento, remarcação, cancelamento e "
         "confiabilidade da compra pela Buser — NADA de bagagem, "
@@ -219,13 +229,14 @@ def no_classificar_tema(state: FaqState) -> dict:
 
 
 def _rotear_por_categoria(state: FaqState) -> str:
-    return "coletar" if state.get("categoria") == "empresa" else "categoria_nao_implementada"
+    categorias_implementadas = ("empresa", "feriado")
+    return "coletar" if state.get("categoria") in categorias_implementadas else "categoria_nao_implementada"
 
 
 def no_categoria_nao_implementada(state: FaqState) -> dict:
     raise NotImplementedError(
         f"Geração de FAQ pra categoria '{state.get('categoria')}' ainda não "
-        f"foi implementada — só empresa tem gerador por enquanto."
+        f"foi implementada — só empresa e feriado têm gerador por enquanto."
     )
 
 
@@ -239,15 +250,23 @@ def no_gerar(state: FaqState) -> dict:
     fontes = state.get("fontes") or {}
 
     if foco == "geral":
-        # Foco "geral" usa o sistema híbrido de base_empresas_faq.py: parte
-        # das perguntas (as universais sobre a Buser — como comprar,
-        # cancelar, atendimento etc.) vem de um banco pronto, sem custo de
-        # IA; só a parte específica da empresa é gerada, na proporção de 1
-        # gerada a cada 6 pedidas (calcular_divisao). Isso só se aplica ao
-        # foco "geral": o banco é todo sobre assunto geral/compra, não tem
-        # nada de "regras" (bagagem, documento, pet, desconto) — misturar
-        # nos outros focos devolveria pergunta fora do assunto pedido.
-        resultado = montar_faq_empresa(
+        # Foco "geral" usa o sistema híbrido de base_empresas_faq.py/
+        # base_feriados_faq.py: parte das perguntas (as universais sobre a
+        # Buser — como comprar, cancelar, atendimento etc.) vem de um banco
+        # pronto, sem custo de IA; só a parte específica da
+        # empresa/feriado é gerada, na proporção de 1 gerada a cada 6
+        # pedidas (calcular_divisao). Isso só se aplica ao foco "geral": o
+        # banco é todo sobre assunto geral/compra, não tem nada de "regras"
+        # (bagagem, documento, pet, desconto) — misturar nos outros focos
+        # devolveria pergunta fora do assunto pedido. O banco é diferente
+        # por categoria (perguntas de empresa citam "viajar com a
+        # {entidade}", as de feriado citam "o feriado de {entidade}" —
+        # misturado ficaria sem sentido pra qualquer uma das duas).
+        montar_faq = {
+            "empresa": montar_faq_empresa,
+            "feriado": montar_faq_feriado,
+        }[state["categoria"]]
+        resultado = montar_faq(
             entidade=state["entidade"],
             fontes=fontes,
             quantidade_perguntas=state.get("quantidade_perguntas") or QUANTIDADE_PERGUNTAS_PADRAO,

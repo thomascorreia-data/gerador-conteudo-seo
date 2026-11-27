@@ -31,7 +31,7 @@ from typing import TypedDict
 from langgraph.graph import StateGraph, END
 from unidecode import unidecode
 
-from interpretador_descricao import classificar_tema
+from interpretador_descricao import classificar_tema, obter_mes_dia_fixo_feriado
 from base_empresas import coletar_empresa
 from base_pontos_turisticos import coletar_ponto_turistico
 from base_cidade import coletando_conteudo
@@ -39,7 +39,7 @@ from base_rodoviarias import coletar_rodoviaria
 from base_lugares_genericos import coletar_lugar_generico
 from base_eventos import coletar_evento
 from base_feriados import coletar_feriado
-from feriados_datas import calcular_data_feriado, formatar_data_extenso, formatar_dia_semana
+from feriados_datas import calcular_data_feriado, calcular_proxima_ocorrencia, formatar_data_extenso, formatar_dia_semana
 from interacao_ia_descricao import gerar_texto_bruto, humanizar_texto, modelo, montar_fontes_texto
 
 MAX_TENTATIVAS = 3
@@ -268,6 +268,18 @@ def no_gerar(state: DescricaoState) -> dict:
         # Calculado em código (feriados_datas.py), não pelo modelo — ver o
         # motivo no docstring de gerar_texto_bruto (data_calculada).
         data = calcular_data_feriado(state["entidade"])
+        if data is None:
+            # Não está na tabela verificada (feriado regional/estadual
+            # fora dos grandes nacionais) — pergunta só o mês/dia pro
+            # modelo (fato de calendário) e o ANO/dia-da-semana a gente
+            # calcula aqui, em código. Sem isso, o modelo "inventava" o
+            # ano sozinho e citava anos já passados.
+            try:
+                info = obter_mes_dia_fixo_feriado(state["entidade"])
+                if info.get("tem_data_fixa") and info.get("mes") and info.get("dia"):
+                    data = calcular_proxima_ocorrencia(info["mes"], info["dia"])
+            except Exception:
+                data = None
         if data:
             data_calculada = f"{formatar_data_extenso(data)} ({formatar_dia_semana(data)})"
 
@@ -405,10 +417,10 @@ def _checar_regras(state: DescricaoState) -> list:
             motivos.append(f"{len(paragrafos)} parágrafos, esperado sempre 4")
 
     # "feriado" só tem estrutura fixa de parágrafo no tom "informativo"
-    # (origem+data / oportunidade de viagem / Buser) — vendas/promocional
-    # são mais livres, igual evento.
-    if state.get("categoria") == "feriado" and state.get("tom") == "informativo" and len(paragrafos) != 3:
-        motivos.append(f"{len(paragrafos)} parágrafos, esperado sempre 3")
+    # (origem+regra / data exata+oportunidade de viagem+Buser, tudo num
+    # parágrafo só) — vendas/promocional são mais livres, igual evento.
+    if state.get("categoria") == "feriado" and state.get("tom") == "informativo" and len(paragrafos) != 2:
+        motivos.append(f"{len(paragrafos)} parágrafos, esperado sempre 2")
 
     return motivos
 

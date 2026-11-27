@@ -92,6 +92,44 @@ def classificar_tema(tema: str) -> dict:
     return resultado
 
 
+PROMPT_MES_DIA_FIXO_FERIADO = """Você é um especialista em feriados, datas comemorativas e calendário litúrgico do Brasil.
+
+Dado o feriado abaixo, diga se ele tem uma data FIXA no calendário (mesmo dia e mês todo ano — como a maioria dos dias de santo/padroeiro, ex: Santos Reis é sempre 6 de janeiro) ou se é uma data MÓVEL (calculada a partir da Páscoa, varia de ano pra ano, ex: Carnaval, Corpus Christi).
+
+Feriado: "{entidade}"
+
+Se for uma data FIXA e você tiver certeza real do dia e mês, devolva eles. Se for uma data MÓVEL, ou se você NÃO tiver certeza de verdade do dia/mês exatos (nome genérico, feriado pouco conhecido, risco de confundir com outro feriado parecido), devolva "tem_data_fixa": false e mes/dia como null — NUNCA invente um dia/mês que você não tem certeza de verdade, é melhor devolver null do que chutar errado.
+
+Responda APENAS com um JSON, sem markdown, sem texto adicional, no seguinte formato:
+{{
+  "tem_data_fixa": true ou false,
+  "mes": numero de 1 a 12, só se tem_data_fixa for true e você tiver certeza, senão null,
+  "dia": numero do dia, só se tem_data_fixa for true e você tiver certeza, senão null,
+  "confianca": "alta, media ou baixa"
+}}
+"""
+
+
+def obter_mes_dia_fixo_feriado(entidade: str) -> dict:
+    """Pra feriados de data FIXA que não estão na tabela verificada de
+    feriados_datas.py (ex: "Santos Reis", "Tratado de Petrópolis") —
+    pergunta ao modelo só o mês/dia (fato de calendário, não aritmética),
+    pra depois o código calcular o ANO/dia-da-semana certos em cima disso
+    (feriados_datas.calcular_proxima_ocorrencia). Evita o mesmo erro que
+    calcular_data_feriado foi criado pra evitar: deixar o modelo "inventar"
+    o ano, que é onde ele historicamente erra (citou 2023/2024 — anos já
+    passados — em vez do próximo ano em que a data realmente cai)."""
+    resposta = modelo.invoke(PROMPT_MES_DIA_FIXO_FERIADO.format(entidade=entidade))
+    texto = resposta.content.strip().replace("```json", "").replace("```", "").strip()
+
+    try:
+        resultado = json.loads(texto)
+    except json.JSONDecodeError:
+        raise ValueError(f"Não foi possível interpretar a resposta do modelo: {texto}")
+
+    return resultado
+
+
 def interpretador(tema: str) -> dict:
     """
     Recebe o tema, classifica sua categoria, roteia para a função de coleta

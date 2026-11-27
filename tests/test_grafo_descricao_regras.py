@@ -117,6 +117,10 @@ def test_no_gerar_feriado_passa_data_calculada_quando_reconhecida(monkeypatch):
 
 def test_no_gerar_feriado_nao_reconhecido_passa_data_calculada_none(monkeypatch):
     monkeypatch.setattr("grafo_descricao.calcular_data_feriado", lambda entidade: None)
+    monkeypatch.setattr(
+        "grafo_descricao.obter_mes_dia_fixo_feriado",
+        lambda entidade: {"tem_data_fixa": False, "mes": None, "dia": None, "confianca": "baixa"},
+    )
 
     recebido = {}
 
@@ -128,6 +132,57 @@ def test_no_gerar_feriado_nao_reconhecido_passa_data_calculada_none(monkeypatch)
     monkeypatch.setattr("grafo_descricao.montar_fontes_texto", lambda fontes: "algo")
 
     no_gerar({"categoria": "feriado", "entidade": "Feriado Desconhecido", "fontes": {}, "tom": "informativo"})
+
+    assert recebido["data_calculada"] is None
+
+
+def test_no_gerar_feriado_fora_da_tabela_usa_mes_dia_do_modelo(monkeypatch):
+    # Caso real que motivou isso: "Tratado de Petrópolis" (17 de novembro)
+    # não está na tabela fixa, mas tem data fixa conhecida -- o modelo
+    # informa mês/dia, e o ANO/dia-da-semana são calculados em código
+    # (nunca pelo modelo, que já citou anos passados por conta própria).
+    import datetime
+    monkeypatch.setattr("grafo_descricao.calcular_data_feriado", lambda entidade: None)
+    monkeypatch.setattr(
+        "grafo_descricao.obter_mes_dia_fixo_feriado",
+        lambda entidade: {"tem_data_fixa": True, "mes": 11, "dia": 17, "confianca": "alta"},
+    )
+    monkeypatch.setattr(
+        "grafo_descricao.calcular_proxima_ocorrencia",
+        lambda mes, dia: datetime.date(2026, 11, 17),
+    )
+
+    recebido = {}
+
+    def _stub(**kwargs):
+        recebido.update(kwargs)
+        return "texto qualquer"
+
+    monkeypatch.setattr("grafo_descricao.gerar_texto_bruto", _stub)
+    monkeypatch.setattr("grafo_descricao.montar_fontes_texto", lambda fontes: "algo")
+
+    no_gerar({"categoria": "feriado", "entidade": "Tratado de Petrópolis", "fontes": {}, "tom": "informativo"})
+
+    assert recebido["data_calculada"] == "17 de novembro de 2026 (terça-feira)"
+
+
+def test_no_gerar_feriado_erro_ao_obter_mes_dia_nao_trava_geracao(monkeypatch):
+    monkeypatch.setattr("grafo_descricao.calcular_data_feriado", lambda entidade: None)
+
+    def _explode(entidade):
+        raise Exception("falha de rede")
+    monkeypatch.setattr("grafo_descricao.obter_mes_dia_fixo_feriado", _explode)
+
+    recebido = {}
+
+    def _stub(**kwargs):
+        recebido.update(kwargs)
+        return "texto qualquer"
+
+    monkeypatch.setattr("grafo_descricao.gerar_texto_bruto", _stub)
+    monkeypatch.setattr("grafo_descricao.montar_fontes_texto", lambda fontes: "algo")
+
+    no_gerar({"categoria": "feriado", "entidade": "Feriado Qualquer", "fontes": {}, "tom": "informativo"})
 
     assert recebido["data_calculada"] is None
 
@@ -368,14 +423,18 @@ def test_cidade_nao_exige_contagem_de_paragrafos():
     assert not any("parágrafos" in m for m in motivos)
 
 
-def test_feriado_informativo_exige_exatamente_3_paragrafos():
-    dois_paragrafos = "Um.\n\nDois."
-    motivos = _checar_regras(_state(dois_paragrafos, categoria="feriado", tom="informativo"))
-    assert any("esperado sempre 3" in m for m in motivos)
+def test_feriado_informativo_exige_exatamente_2_paragrafos():
+    um_paragrafo = "Só um parágrafo aqui."
+    motivos = _checar_regras(_state(um_paragrafo, categoria="feriado", tom="informativo"))
+    assert any("esperado sempre 2" in m for m in motivos)
 
     tres_paragrafos = "Um.\n\nDois.\n\nTrês."
     motivos = _checar_regras(_state(tres_paragrafos, categoria="feriado", tom="informativo"))
-    assert not any("esperado sempre 3" in m for m in motivos)
+    assert any("esperado sempre 2" in m for m in motivos)
+
+    dois_paragrafos = "Um.\n\nDois."
+    motivos = _checar_regras(_state(dois_paragrafos, categoria="feriado", tom="informativo"))
+    assert not any("parágrafos" in m for m in motivos)
 
 
 def test_feriado_vendas_nao_exige_contagem_de_paragrafos():

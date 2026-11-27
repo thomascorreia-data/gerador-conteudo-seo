@@ -49,36 +49,53 @@ FORMATOS_DESCRICAO = {"descrição", "descricao"}
 FORMATOS_FAQ = {"faq"}
 
 
-def _rotulo_dominio(link: str) -> str:
-    """Primeiro rótulo do domínio do link (ex: "eucatur.buser.com.br" ->
-    "eucatur") — usado tanto pro nome de exibição (_entidade_do_link)
-    quanto pro slug de produção (_slug_do_link)."""
-    dominio = urlparse(link or "").netloc.lower()
+def _rotulo_identificador(link: str) -> str:
+    """Slug que identifica a página de verdade — funciona tanto pro padrão
+    de subdomínio próprio de empresa ("eucatur.buser.com.br" -> "eucatur")
+    quanto pro padrão de CAMINHO em www.buser.com.br (ex:
+    "www.buser.com.br/feriados/tratado-de-petropolis" ->
+    "tratado-de-petropolis", "www.buser.com.br/empresas/lopes-tur" ->
+    "lopes-tur") — usado tanto pro nome de exibição (_entidade_do_link)
+    quanto pro slug de produção (_slug_do_link).
+
+    Bug real visto ao vivo antes desse fix: pra link de caminho (domínio
+    sempre "buser.com.br", a entidade de verdade mora no path, não no
+    domínio), a versão antiga usava só o domínio e devolvia sempre "buser"
+    — o FAQ de feriado saía perguntando "quando ocorre o feriado de
+    Buser?" em vez do nome do feriado de verdade."""
+    resultado = urlparse((link or "").strip())
+    dominio = resultado.netloc.lower()
     if dominio.startswith("www."):
         dominio = dominio[4:]
+    caminho = resultado.path.strip("/")
+
+    if dominio == "buser.com.br" and caminho:
+        return caminho.split("/")[-1]
+
     return dominio.split(".")[0] if dominio else ""
 
 
 def _entidade_do_link(link: str) -> str:
-    """Deriva um nome de exibição pra empresa a partir do link — no FAQ não
-    existe campo de nome separado, o "tema" É o link (ver
-    transformacaoJson.py), então não tem de onde tirar o nome real da
-    empresa sem essa heurística. Usa o primeiro rótulo do domínio (ex:
-    "eucatur.buser.com.br" -> "Eucatur"). Fica imperfeito em nomes
-    compostos sem separador (ex: "expressojk" -> "Expressojk" em vez de
-    "Expresso JK") — mesmo trade-off já aceito em slugify()/limpar_slug()
-    no resto do projeto: corrige-se direto no texto gerado quando acontecer."""
-    rotulo = _rotulo_dominio(link).replace("-", " ").replace("_", " ").strip()
-    return rotulo.title() if rotulo else "essa empresa"
+    """Deriva um nome de exibição pra empresa/feriado a partir do link — no
+    FAQ não existe campo de nome separado, o "tema" É o link (ver
+    transformacaoJson.py), então não tem de onde tirar o nome real sem essa
+    heurística. Usa _rotulo_identificador (ex: "eucatur.buser.com.br" ->
+    "Eucatur", "www.buser.com.br/feriados/tratado-de-petropolis" ->
+    "Tratado De Petropolis"). Fica imperfeito em nomes compostos sem
+    separador (ex: "expressojk" -> "Expressojk" em vez de "Expresso JK") —
+    mesmo trade-off já aceito em slugify()/limpar_slug() no resto do
+    projeto: corrige-se direto no texto gerado quando acontecer."""
+    rotulo = _rotulo_identificador(link).replace("-", " ").replace("_", " ").strip()
+    return rotulo.title() if rotulo else "essa página"
 
 
 def _slug_do_link(link: str) -> str:
-    """Slug da empresa a partir do link, pro campo "company_slug" do JSON
-    exportado — mesmo rótulo de domínio de _entidade_do_link(), mas SEM
+    """Slug da empresa/feriado a partir do link, pro campo "company_slug" do
+    JSON exportado — mesmo rótulo de _entidade_do_link(), mas SEM
     prettificar: a API de produção (ver enviando/enviando--buser.py) espera
-    o slug como já vem no domínio (minúsculo, com hífen), não com espaço
-    nem maiúscula."""
-    return _rotulo_dominio(link)
+    o slug como já vem (minúsculo, com hífen), não com espaço nem
+    maiúscula."""
+    return _rotulo_identificador(link)
 
 
 def _formatar_faq_texto(perguntas: list) -> str:

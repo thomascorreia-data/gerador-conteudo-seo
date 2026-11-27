@@ -49,6 +49,27 @@ FERIADOS_FIXOS = {
     "finados": (11, 2),
     "proclamacao da republica": (11, 15),
     "natal": (12, 25),
+    # Feriados estaduais/municipais fora dos "grandes" nacionais acima —
+    # adicionados aqui porque o modelo já errou esses especificamente ao
+    # tentar "adivinhar" o mês/dia sozinho (ver obter_mes_dia_fixo_feriado):
+    # testado ao vivo, "Tratado de Petrópolis" saiu como 17 de JANEIRO
+    # (errado, repetidamente, com "confiança alta") em vez de 17 de
+    # novembro — confirmado contra fonte real antes de entrar aqui.
+    "tratado de petropolis": (11, 17),
+    "revolucao pernambucana de 1817": (3, 6),
+    "martires de cunhau e uruacu": (10, 3),
+    "imaculada conceicao": (12, 8),
+    "dia do catolico": (1, 20),
+    "aniversario do acre": (6, 15),
+    "dia de cabralzinho": (5, 15),
+    "nossa senhora da luz dos pinhais": (9, 8),
+    "nossa senhora da vitoria": (9, 8),
+    "marechal floriano peixoto": (10, 31),
+    "marechal floriano": (10, 31),
+    "sao salvador": (8, 6),
+    "abolicao da escravidao no ceara": (3, 25),
+    "emancipacao politica de sergipe": (7, 8),
+    "fundacao de brasilia": (4, 21),
 }
 
 # Feriados MÓVEIS, calculados a partir da Páscoa (offset em dias — negativo
@@ -62,6 +83,7 @@ FERIADOS_MOVEIS_OFFSET_PASCOA = {
     "pascoa": 0,
     "domingo de pascoa": 0,
     "corpus christi": 60,
+    "nossa senhora da penha": 7,  # domingo da oitava de Páscoa
 }
 
 
@@ -79,6 +101,21 @@ def _data_do_feriado_no_ano(chave_normalizada: str, ano: int):
         offset = FERIADOS_MOVEIS_OFFSET_PASCOA[chave_normalizada]
         return _pascoa(ano) + datetime.timedelta(days=offset)
     return None
+
+
+def calcular_proxima_ocorrencia(mes: int, dia: int, hoje: datetime.date = None) -> datetime.date:
+    """Dado um mês/dia FIXO (ex: dia de santo, sempre o mesmo todo ano),
+    devolve a próxima ocorrência a partir de `hoje` — esse ano se ainda não
+    passou, senão ano que vem. É a mesma regra de "sempre no futuro" de
+    calcular_data_feriado, só que recebendo mês/dia prontos em vez de
+    procurar nas tabelas fixas — usado quando o nome do feriado não está
+    nas tabelas, mas o modelo sabe a data fixa dele (ver
+    interpretador_descricao.obter_mes_dia_fixo_feriado)."""
+    hoje = hoje or datetime.date.today()
+    data_este_ano = datetime.date(hoje.year, mes, dia)
+    if data_este_ano >= hoje:
+        return data_este_ano
+    return datetime.date(hoje.year + 1, mes, dia)
 
 
 def calcular_data_feriado(nome_feriado: str, hoje: datetime.date = None) -> datetime.date:

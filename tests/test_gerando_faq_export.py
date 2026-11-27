@@ -16,9 +16,28 @@ def test_entidade_do_link_prettifica_pro_nome_de_exibicao():
     assert _entidade_do_link("https://www.expresso-jk.buser.com.br") == "Expresso Jk"
 
 
+def test_entidade_do_link_feriado_usa_o_slug_do_caminho_nao_o_dominio():
+    # Bug real visto ao vivo: pra link de caminho (www.buser.com.br/
+    # feriados/<slug>), o domínio sozinho é sempre "buser.com.br" — usar só
+    # o domínio devolvia sempre "Buser" como entidade, fazendo o FAQ
+    # perguntar "quando ocorre o feriado de Buser?" em vez do feriado real.
+    assert _entidade_do_link("https://www.buser.com.br/feriados/tratado-de-petropolis") == "Tratado De Petropolis"
+    assert _entidade_do_link("https://www.buser.com.br/feriados/corpus-christi") == "Corpus Christi"
+
+
+def test_entidade_do_link_empresa_por_caminho_tambem_usa_o_slug():
+    # Mesmo bug, mesma causa: "/empresas/<slug>" é um padrão de link válido
+    # pra empresa (ver classificar_tema_faq), não só o subdomínio próprio.
+    assert _entidade_do_link("https://www.buser.com.br/empresas/lopes-tur") == "Lopes Tur"
+
+
 def test_slug_do_link_mantem_minusculo_e_hifen():
     assert _slug_do_link("https://eucatur.buser.com.br/") == "eucatur"
     assert _slug_do_link("https://www.expresso-jk.buser.com.br") == "expresso-jk"
+
+
+def test_slug_do_link_feriado_usa_o_caminho():
+    assert _slug_do_link("https://www.buser.com.br/feriados/tratado-de-petropolis") == "tratado-de-petropolis"
 
 
 def test_slug_do_link_sem_link_devolve_vazio():

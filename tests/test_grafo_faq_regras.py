@@ -88,21 +88,34 @@ def test_caminho_pontos_e_ponto_embarque():
     assert classificar_tema_faq("https://www.buser.com.br/pontos/sp/batatais") == "ponto_embarque"
 
 
+def test_caminho_feriados_e_feriado():
+    assert classificar_tema_faq("https://www.buser.com.br/feriados/corpus-christi") == "feriado"
+
+
 def test_link_fora_do_padrao_e_desconhecida():
     assert classificar_tema_faq("https://outrosite.com.br/qualquer-coisa") == "desconhecida"
     assert classificar_tema_faq("") == "desconhecida"
     assert classificar_tema_faq(None) == "desconhecida"
 
 
-# --- roteamento por categoria (empresa segue, resto dá erro claro) ---------
+# --- roteamento por categoria (empresa/feriado seguem, resto dá erro claro) -
 
 def test_no_classificar_tema_preenche_categoria():
     resultado = no_classificar_tema({"link": "https://eucatur.buser.com.br/"})
     assert resultado == {"categoria": "empresa"}
 
 
+def test_no_classificar_tema_preenche_categoria_feriado():
+    resultado = no_classificar_tema({"link": "https://www.buser.com.br/feriados/corpus-christi"})
+    assert resultado == {"categoria": "feriado"}
+
+
 def test_roteamento_empresa_segue_pra_coletar():
     assert _rotear_por_categoria({"categoria": "empresa"}) == "coletar"
+
+
+def test_roteamento_feriado_segue_pra_coletar():
+    assert _rotear_por_categoria({"categoria": "feriado"}) == "coletar"
 
 
 def test_roteamento_outra_categoria_vai_pra_nao_implementada():
@@ -247,11 +260,37 @@ def test_no_gerar_foco_geral_usa_montar_faq_empresa(monkeypatch):
     monkeypatch.setattr("grafo_faq.gerar_faq_bruto", _explode)
 
     resultado = no_gerar({
-        "entidade": "Eucatur", "fontes": {}, "foco": "geral", "quantidade_perguntas": 5,
+        "entidade": "Eucatur", "categoria": "empresa", "fontes": {}, "foco": "geral", "quantidade_perguntas": 5,
     })
 
     assert chamadas == [("Eucatur", 5)]
     assert resultado["perguntas_geradas"] == [_par("Pergunta do banco", "Resposta do banco")]
+
+
+def test_no_gerar_foco_geral_feriado_usa_montar_faq_feriado(monkeypatch):
+    chamadas = []
+
+    def _stub(entidade, fontes, quantidade_perguntas, palavras_chave=None):
+        chamadas.append((entidade, quantidade_perguntas))
+        return {
+            "perguntas": [_par("Pergunta do banco de feriado", "Resposta do banco")],
+            "quantidade_pedida": quantidade_perguntas,
+            "quantidade_gerada": 0,
+            "quantidade_do_banco": 1,
+        }
+
+    monkeypatch.setattr("grafo_faq.montar_faq_feriado", _stub)
+
+    def _explode(*a, **k):
+        raise AssertionError("não deveria chamar gerar_faq_bruto no foco 'geral'")
+    monkeypatch.setattr("grafo_faq.gerar_faq_bruto", _explode)
+
+    resultado = no_gerar({
+        "entidade": "Corpus Christi", "categoria": "feriado", "fontes": {}, "foco": "geral", "quantidade_perguntas": 5,
+    })
+
+    assert chamadas == [("Corpus Christi", 5)]
+    assert resultado["perguntas_geradas"] == [_par("Pergunta do banco de feriado", "Resposta do banco")]
 
 
 def test_no_gerar_foco_compra_nao_usa_banco_hibrido(monkeypatch):

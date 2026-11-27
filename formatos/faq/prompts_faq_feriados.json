@@ -1,0 +1,63 @@
+{
+  "descricao": "Config do FAQ específico de feriado: banco de perguntas prontas (universais, sobre a Buser — mesma resposta pra qualquer feriado) + templates de geração pra complementar com o que for específico daquele feriado (origem, data/regra de quando ocorre, tradições). Cada pergunta (pronta ou gerada) tem um \"topico\" — usado só pra garantir que o mesmo ASSUNTO não apareça 2x no mesmo FAQ.",
+  "perguntas_prontas": [
+    {
+      "topico": "comprar",
+      "pergunta": "Como faço para comprar passagem pela Buser para viajar no feriado de {entidade}?",
+      "resposta": "Basta acessar o site ou aplicativo da Buser, buscar seu destino e escolher o horário que preferir. Todo o processo de reserva é feito online, sem precisar ir a um guichê."
+    },
+    {
+      "topico": "cancelamento",
+      "pergunta": "Posso cancelar minha passagem se eu mudar meus planos para o feriado de {entidade}?",
+      "resposta": "Sim, a Buser oferece cancelamento grátis, direto pelo site ou aplicativo, dentro do prazo previsto para a tarifa escolhida."
+    },
+    {
+      "topico": "remarcacao",
+      "pergunta": "É possível remarcar minha viagem marcada para o feriado de {entidade}?",
+      "resposta": "Sim, a remarcação é feita de forma prática pelo site ou app da Buser, sem precisar ligar ou ir até um guichê."
+    },
+    {
+      "topico": "pagamento",
+      "pergunta": "Quais formas de pagamento a Buser aceita?",
+      "resposta": "Você pode pagar com cartão de crédito, débito, Pix ou boleto, dependendo das opções disponíveis para a rota escolhida."
+    },
+    {
+      "topico": "atendimento",
+      "pergunta": "Tenho atendimento se precisar de ajuda durante a viagem no feriado de {entidade}?",
+      "resposta": "Sim, a Buser oferece atendimento humano 24 horas para tirar dúvidas e ajudar em qualquer etapa da sua viagem, inclusive durante feriados."
+    },
+    {
+      "topico": "bilhete",
+      "pergunta": "Preciso imprimir o bilhete da minha passagem?",
+      "resposta": "Não. O bilhete é digital e fica disponível no seu e-mail e na sua conta da Buser, podendo ser apresentado direto pelo celular no embarque."
+    },
+    {
+      "topico": "seguranca",
+      "pergunta": "A compra de passagem pela Buser é segura?",
+      "resposta": "Sim. A Buser utiliza um processo de pagamento seguro e protege os dados de quem compra em todas as etapas."
+    },
+    {
+      "topico": "antecedencia",
+      "pergunta": "Com quanto tempo de antecedência devo comprar minha passagem para o feriado de {entidade}?",
+      "resposta": "Em feriados a procura costuma ser maior, então vale a pena garantir sua passagem com antecedência para ter mais opções de horário e preço."
+    },
+    {
+      "topico": "confirmacao",
+      "pergunta": "Como recebo a confirmação da minha reserva?",
+      "resposta": "Assim que o pagamento é aprovado, você recebe a confirmação por e-mail e o bilhete já fica disponível na sua conta da Buser."
+    },
+    {
+      "topico": "poltronas",
+      "pergunta": "As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?",
+      "resposta": "Sim, a Buser conta com poltronas reclináveis pensadas para tornar viagens mais longas, como as de feriado prolongado, mais confortáveis."
+    }
+  ],
+  "geracao": {
+    "sem_faq": {
+      "template": "Você é um redator de SEO especializado em criar FAQs para um site de transporte rodoviário.\n\nEste FAQ sobre o feriado de {entidade} JÁ TEM perguntas prontas sobre a Buser (como comprar, cancelar, remarcar, formas de pagamento, etc.) — sua tarefa é complementar com exatamente {quantidade_perguntas} pergunta(s) e resposta(s) ORIGINAIS sobre o FERIADO {entidade} especificamente (não sobre a Buser em geral, isso já está coberto).\n\nIMPORTANTE:\n- Toda pergunta e resposta deve vir SÓ do conteúdo coletado abaixo — não invente informação que não esteja explícita ali (ex: NÃO invente uma data exata com ano específico se não estiver no conteúdo, nem invente se é feriado nacional/estadual/municipal sem isso estar explícito)\n- NÃO repita nenhuma das perguntas já prontas, nem pergunte sobre o MESMO ASSUNTO delas, mesmo com palavras diferentes (ex: se já existe pergunta sobre segurança da compra, não pergunte de novo sobre isso). Perguntas e assuntos já usados:\n{perguntas_evitar}\n- PRIORIDADE: a primeira pergunta gerada deve ser sobre QUANDO o feriado ocorre (a regra/data, sem inventar ano específico) — é a dúvida mais óbvia de quem está nessa página. Só pule isso se o conteúdo coletado genuinamente não disser nada sobre quando o feriado acontece. As demais perguntas (se houver mais de uma pra gerar) podem cobrir origem/significado, tradições de como é comemorado, se forma feriado prolongado\n- NÃO crie perguntas sobre preço específico de passagem — esse dado muda com frequência e fica desatualizado rápido\n- Não copie frases prontas do conteúdo, reescreva as respostas com suas próprias palavras\n- Gere exatamente {quantidade_perguntas} pares de pergunta e resposta, nem mais nem menos\n- Pra cada par, inclua também um \"topico\": uma ou duas palavras (snake_case, ex: \"origem\", \"tradicao\") resumindo o ASSUNTO da pergunta — usado só pra evitar assunto repetido, não aparece pro leitor\n\nConteúdo coletado sobre {entidade}:\n{fontes_texto}\n\nResponda APENAS com um JSON, sem markdown, sem texto adicional, no seguinte formato:\n[\n  {{\"pergunta\": \"...\", \"resposta\": \"...\", \"topico\": \"...\"}}\n]"
+    },
+    "com_faq": {
+      "template": "Você é um redator de SEO especializado em criar FAQs para um site de transporte rodoviário.\n\nEste FAQ sobre o feriado de {entidade} JÁ TEM perguntas prontas sobre a Buser (como comprar, cancelar, remarcar, formas de pagamento, etc.) — sua tarefa é complementar com exatamente {quantidade_perguntas} pergunta(s) e resposta(s) ORIGINAIS sobre o FERIADO {entidade} especificamente (não sobre a Buser em geral, isso já está coberto).\n\nA página de {entidade} já tem um FAQ real, coletado abaixo — use-o como fonte confiável pra essas perguntas complementares. Pode reescrever/adaptar pares desse FAQ real, ou usar o conteúdo geral também coletado, mas sempre baseado no que está disponível.\n\nIMPORTANTE:\n- Toda pergunta e resposta deve vir SÓ do que está nas fontes abaixo — não invente informação que não esteja explícita ali (ex: NÃO invente uma data exata com ano específico se não estiver nas fontes)\n- PRIORIDADE: a primeira pergunta gerada deve ser sobre QUANDO o feriado ocorre (a regra/data, sem inventar ano específico), se as fontes disserem algo sobre isso — é a dúvida mais óbvia de quem está nessa página\n- NÃO repita nenhuma das perguntas já prontas, nem pergunte algo sobre o MESMO ASSUNTO delas, mesmo com palavras diferentes. Perguntas e assuntos já usados:\n{perguntas_evitar}\n- NÃO crie perguntas sobre preço específico — esse dado muda com frequência\n- Não copie frases prontas literalmente, reescreva com suas próprias palavras\n- Gere exatamente {quantidade_perguntas} pares de pergunta e resposta, nem mais nem menos\n- Pra cada par, inclua também um \"topico\": uma ou duas palavras (snake_case) resumindo o ASSUNTO da pergunta — usado só pra evitar assunto repetido, não aparece pro leitor\n\nFAQ real já existente sobre {entidade}:\n{faq_existente_texto}\n\nConteúdo geral coletado sobre {entidade} (contexto extra):\n{fontes_texto}\n\nResponda APENAS com um JSON, sem markdown, sem texto adicional, no seguinte formato:\n[\n  {{\"pergunta\": \"...\", \"resposta\": \"...\", \"topico\": \"...\"}}\n]"
+    }
+  }
+}
