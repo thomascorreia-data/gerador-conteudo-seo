@@ -189,6 +189,30 @@ Responda APENAS com um JSON, sem markdown, sem texto adicional, no formato:
 {{"foco_ok": true ou false, "motivos": ["motivo 1"]}}
 """
 
+# Prompt À PARTE pro foco "geral" — testado ao vivo: mesmo com
+# FOCO_DESCRICAO_CURTA["geral"] explicando que assunto da página (origem/
+# data/tradição do feriado, ou da empresa) também vale, o modelo ainda
+# reprovava boa parte das vezes (5 de 7 páginas testadas, sempre dizendo
+# que uma pergunta sobre origem/significado do feriado "não é relacionada
+# à Buser"). Causa provável: pedir o mesmo julgamento de FOCO de
+# "compra"/"regras" (que têm restrição de verdade) deixa a porta aberta
+# pro modelo aplicar o MESMO rigor aqui, mesmo "geral" não tendo restrição
+# nenhuma por definição. Solução: nem perguntar sobre foco pro "geral" —
+# só a checagem de pergunta "meta" importa (a de assunto já é coberta,
+# porque não existe assunto errado possível nesse foco).
+PROMPT_REVISOR_IA_GERAL = """Você é um revisor de FAQs gerados por IA para um site de transporte rodoviário (Buser).
+
+Esse FAQ é de foco "geral" — ou seja, NÃO HÁ restrição de assunto nenhuma: qualquer pergunta relacionada à Buser (comprar, cancelar, atendimento, poltronas etc.) OU ao assunto específico da página (a empresa de ônibus, ou o feriado em questão — origem, significado, data, tradições) é válida. NÃO reprove nenhuma pergunta por causa do assunto dela.
+
+Sua ÚNICA tarefa é checar se alguma pergunta é "META": sobre onde tirar dúvida, como entrar em contato, ou só encaminha o leitor pra outro canal/site em vez de responder de verdade (ex: "o que fazer se minha dúvida não estiver aqui?", "onde posso saber mais?", "quais os canais de atendimento?"). Isso NUNCA é uma pergunta de FAQ válida — reprove se achar qualquer uma assim.
+
+PERGUNTAS E RESPOSTAS:
+{texto_faq}
+
+Responda APENAS com um JSON, sem markdown, sem texto adicional, no formato:
+{{"foco_ok": true ou false, "motivos": ["motivo 1"]}}
+"""
+
 
 class FaqState(TypedDict, total=False):
     # entrada
@@ -362,16 +386,23 @@ def no_revisor_ia(state: FaqState) -> dict:
     API, mesmo no foco "geral" (que não tem assunto pra restringir) —
     ainda tem uma coisa importante pra julgar em qualquer foco: pergunta
     "meta" que virou paráfrase e passou batido pelo revisor determinístico
-    (ver comentário de PROMPT_REVISOR_IA)."""
+    (ver comentário de PROMPT_REVISOR_IA). Foco "geral" usa um prompt À
+    PARTE (PROMPT_REVISOR_IA_GERAL) que nem pergunta sobre foco — ver o
+    comentário dele pro motivo (testado ao vivo: pedir o mesmo julgamento
+    de foco de "compra"/"regras" fazia o modelo reprovar pergunta boa
+    sobre origem/significado do feriado a maior parte das vezes)."""
     foco = (state.get("foco") or "geral").strip().lower()
     perguntas = state.get("perguntas_humanizadas") or []
     texto_faq = "\n\n".join(f"P: {p['pergunta']}\nR: {p['resposta']}" for p in perguntas)
 
-    prompt = PROMPT_REVISOR_IA.format(
-        foco=foco,
-        foco_descricao=FOCO_DESCRICAO_CURTA.get(foco, "sem restrição de assunto conhecida"),
-        texto_faq=texto_faq,
-    )
+    if foco == "geral":
+        prompt = PROMPT_REVISOR_IA_GERAL.format(texto_faq=texto_faq)
+    else:
+        prompt = PROMPT_REVISOR_IA.format(
+            foco=foco,
+            foco_descricao=FOCO_DESCRICAO_CURTA.get(foco, "sem restrição de assunto conhecida"),
+            texto_faq=texto_faq,
+        )
     resposta = modelo.invoke(prompt)
     texto_resposta = resposta.content.strip().replace("```json", "").replace("```", "").strip()
 

@@ -48,6 +48,12 @@ from faq.interacao_ia_faq import QUANTIDADE_PERGUNTAS_PADRAO  # noqa: E402
 FORMATOS_DESCRICAO = {"descrição", "descricao"}
 FORMATOS_FAQ = {"faq"}
 
+# Preposições/artigos que o title-case comum (str.title()) capitaliza
+# errado quando prettifica um slug (ex: "tratado-de-petropolis" ->
+# "Tratado De Petropolis", devia ser "Tratado de Petropolis") — usado só
+# em _entidade_do_link(), nunca na primeira palavra do nome.
+PREPOSICOES_MINUSCULAS = {"de", "da", "do", "das", "dos", "e"}
+
 
 def _rotulo_identificador(link: str) -> str:
     """Slug que identifica a página de verdade — funciona tanto pro padrão
@@ -82,11 +88,23 @@ def _entidade_do_link(link: str) -> str:
     heurística. Usa _rotulo_identificador (ex: "eucatur.buser.com.br" ->
     "Eucatur", "www.buser.com.br/feriados/tratado-de-petropolis" ->
     "Tratado De Petropolis"). Fica imperfeito em nomes compostos sem
-    separador (ex: "expressojk" -> "Expressojk" em vez de "Expresso JK") —
-    mesmo trade-off já aceito em slugify()/limpar_slug() no resto do
-    projeto: corrige-se direto no texto gerado quando acontecer."""
+    separador (ex: "expressojk" -> "Expressojk" em vez de "Expresso JK"), e
+    não recupera acento nenhum (o slug nunca teve — "apresentacao" vira
+    "Apresentacao", não "Apresentação") — mesmo trade-off já aceito em
+    slugify()/limpar_slug() no resto do projeto: corrige-se direto no
+    texto gerado quando acontecer."""
     rotulo = _rotulo_identificador(link).replace("-", " ").replace("_", " ").strip()
-    return rotulo.title() if rotulo else "essa página"
+    if not rotulo:
+        return "essa página"
+    palavras = [
+        palavra if palavra in PREPOSICOES_MINUSCULAS else palavra.capitalize()
+        for palavra in rotulo.split(" ")
+    ]
+    # A primeira palavra nunca fica em minúsculo, mesmo sendo preposição
+    # (ex: um slug hipotético começando com "de-algo" ainda vira "De Algo").
+    if palavras:
+        palavras[0] = palavras[0].capitalize()
+    return " ".join(palavras)
 
 
 def _slug_do_link(link: str) -> str:

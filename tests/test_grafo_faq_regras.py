@@ -353,6 +353,23 @@ def test_revisor_ia_chama_modelo_mesmo_no_foco_geral(monkeypatch):
     assert resultado == {"revisao_ia": {"foco_ok": False, "motivos": ["pergunta meta disfarçada"]}}
 
 
+def test_revisor_ia_foco_geral_usa_prompt_que_nem_pergunta_sobre_foco(monkeypatch):
+    # Caso real que motivou isso: testado ao vivo, o modelo reprovava boa
+    # parte das vezes (5 de 7 páginas) uma pergunta boa sobre origem/
+    # significado do feriado, achando que "não é relacionada à Buser" —
+    # mesmo com a descrição do foco "geral" já permitindo isso. A correção
+    # foi nem perguntar sobre foco pro "geral": o prompt usado nesse caso
+    # não deve conter a palavra "FOCO:" (ponto 1 do prompt genérico).
+    fake = _FakeModelo('{"foco_ok": true, "motivos": []}')
+    monkeypatch.setattr("grafo_faq.modelo", fake)
+
+    no_revisor_ia({"foco": "geral", "perguntas_humanizadas": [_par("Qual a origem do feriado?", "R1")]})
+
+    prompt_usado = fake.chamadas[0]
+    assert "FOCO:" not in prompt_usado
+    assert "NÃO reprove nenhuma pergunta por causa do assunto" in prompt_usado
+
+
 def test_revisor_ia_chama_modelo_pro_foco_compra(monkeypatch):
     fake = _FakeModelo('{"foco_ok": false, "motivos": ["fala de bagagem"]}')
     monkeypatch.setattr("grafo_faq.modelo", fake)

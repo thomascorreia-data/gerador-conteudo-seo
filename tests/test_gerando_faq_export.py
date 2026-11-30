@@ -21,7 +21,7 @@ def test_entidade_do_link_feriado_usa_o_slug_do_caminho_nao_o_dominio():
     # feriados/<slug>), o domínio sozinho é sempre "buser.com.br" — usar só
     # o domínio devolvia sempre "Buser" como entidade, fazendo o FAQ
     # perguntar "quando ocorre o feriado de Buser?" em vez do feriado real.
-    assert _entidade_do_link("https://www.buser.com.br/feriados/tratado-de-petropolis") == "Tratado De Petropolis"
+    assert _entidade_do_link("https://www.buser.com.br/feriados/tratado-de-petropolis") == "Tratado de Petropolis"
     assert _entidade_do_link("https://www.buser.com.br/feriados/corpus-christi") == "Corpus Christi"
 
 
@@ -29,6 +29,15 @@ def test_entidade_do_link_empresa_por_caminho_tambem_usa_o_slug():
     # Mesmo bug, mesma causa: "/empresas/<slug>" é um padrão de link válido
     # pra empresa (ver classificar_tema_faq), não só o subdomínio próprio.
     assert _entidade_do_link("https://www.buser.com.br/empresas/lopes-tur") == "Lopes Tur"
+
+
+def test_entidade_do_link_nao_capitaliza_preposicoes():
+    # Bug real visto ao vivo: str.title() comum deixava "Tratado De
+    # Petropolis" e "Nossa Senhora Da Apresentacao" — preposição/artigo no
+    # meio do nome deve ficar minúsculo, só a primeira palavra nunca.
+    assert _entidade_do_link("https://www.buser.com.br/feriados/nossa-senhora-da-apresentacao") == "Nossa Senhora da Apresentacao"
+    assert _entidade_do_link("https://www.buser.com.br/feriados/dia-do-trabalho") == "Dia do Trabalho"
+    assert _entidade_do_link("https://www.buser.com.br/feriados/revolucao-farroupilha-dia-do-gaucho") == "Revolucao Farroupilha Dia do Gaucho"
 
 
 def test_slug_do_link_mantem_minusculo_e_hifen():

@@ -1,0 +1,733 @@
+[
+    {
+        "id": "thomas-0",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/dia-da-adesao-do-para",
+        "conteudo_gerado": "P: Preciso imprimir o bilhete da minha passagem?<br>R: Não é necessário. O bilhete é digital e fica acessível no seu e-mail e na sua conta da Buser, podendo ser apresentado diretamente pelo celular no momento do embarque.<br><br>P: Quais formas de pagamento a Buser aceita?<br>R: Você pode optar por pagar com cartão de crédito, débito, Pix ou boleto, dependendo das opções disponíveis para a rota que você escolher.<br><br>P: Posso cancelar minha passagem se eu mudar meus planos para o feriado de Dia da Adesao do Para?<br>R: Sim, a Buser oferece cancelamento gratuito, que pode ser feito diretamente pelo site ou aplicativo, desde que esteja dentro do prazo estipulado para a tarifa escolhida.<br><br>P: Quando é comemorado o Dia da Adesão do Pará?<br>R: O Dia da Adesão do Pará é celebrado todo ano no dia 15 de agosto.<br><br>P: A compra de passagem pela Buser é segura?<br>R: Sim, a Buser adota um processo de pagamento seguro e protege os dados dos usuários em todas as fases da compra.<br><br>P: Qual é o significado do Dia da Adesão do Pará?<br>R: Esse feriado celebra a incorporação do Estado do Pará à Federação Brasileira, simbolizando a união e a identidade regional do estado.<br><br>P: É possível remarcar minha viagem marcada para o feriado de Dia da Adesao do Para?<br>R: Sim, você pode remarcar de forma simples pelo site ou aplicativo da Buser, sem a necessidade de ligar ou ir a um guichê.",
+        "company_slug": "dia-da-adesao-do-para",
+        "faqs": [
+            {
+                "question": "Preciso imprimir o bilhete da minha passagem?",
+                "answer": "Não é necessário. O bilhete é digital e fica acessível no seu e-mail e na sua conta da Buser, podendo ser apresentado diretamente pelo celular no momento do embarque."
+            },
+            {
+                "question": "Quais formas de pagamento a Buser aceita?",
+                "answer": "Você pode optar por pagar com cartão de crédito, débito, Pix ou boleto, dependendo das opções disponíveis para a rota que você escolher."
+            },
+            {
+                "question": "Posso cancelar minha passagem se eu mudar meus planos para o feriado de Dia da Adesao do Para?",
+                "answer": "Sim, a Buser oferece cancelamento gratuito, que pode ser feito diretamente pelo site ou aplicativo, desde que esteja dentro do prazo estipulado para a tarifa escolhida."
+            },
+            {
+                "question": "Quando é comemorado o Dia da Adesão do Pará?",
+                "answer": "O Dia da Adesão do Pará é celebrado todo ano no dia 15 de agosto."
+            },
+            {
+                "question": "A compra de passagem pela Buser é segura?",
+                "answer": "Sim, a Buser adota um processo de pagamento seguro e protege os dados dos usuários em todas as fases da compra."
+            },
+            {
+                "question": "Qual é o significado do Dia da Adesão do Pará?",
+                "answer": "Esse feriado celebra a incorporação do Estado do Pará à Federação Brasileira, simbolizando a união e a identidade regional do estado."
+            },
+            {
+                "question": "É possível remarcar minha viagem marcada para o feriado de Dia da Adesao do Para?",
+                "answer": "Sim, você pode remarcar de forma simples pelo site ou aplicativo da Buser, sem a necessidade de ligar ou ir a um guichê."
+            }
+        ]
+    },
+    {
+        "id": "thomas-1",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/padroeira-de-feira-de-santana-ba",
+        "conteudo_gerado": "P: É possível remarcar minha viagem marcada para o feriado de Padroeira de Feira de Santana Ba?<br>R: Sim, você pode remarcar sua viagem de forma simples pelo site ou pelo aplicativo da Buser, sem precisar fazer ligações ou ir até um guichê.<br><br>P: Quais são as tradições associadas ao feriado de Padroeira de Feira de Santana?<br>R: Durante o feriado, a comunidade se envolve em várias festividades, como missas, procissões e eventos culturais, que demonstram a devoção da população à santa, considerada um símbolo de proteção e esperança.<br><br>P: As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?<br>R: Sim, a Buser oferece poltronas reclináveis que foram projetadas para tornar suas viagens longas, incluindo as do feriado prolongado, bem mais confortáveis.<br><br>P: Quando ocorre o feriado de Padroeira de Feira de Santana?<br>R: O feriado em homenagem à Padroeira de Feira de Santana é comemorado todo ano no dia 26 de julho.<br><br>P: A compra de passagem pela Buser é segura?<br>R: Sim. A Buser adota um sistema de pagamento seguro e protege os dados dos clientes em todas as etapas da compra.<br><br>P: Preciso imprimir o bilhete da minha passagem?<br>R: Não. O bilhete é digital e fica disponível no seu e-mail e na sua conta da Buser, podendo ser apresentado diretamente pelo celular no momento do embarque.<br><br>P: Como recebo a confirmação da minha reserva?<br>R: Assim que o pagamento é aprovado, você recebe a confirmação por e-mail e o bilhete fica disponível na sua conta da Buser.",
+        "company_slug": "padroeira-de-feira-de-santana-ba",
+        "faqs": [
+            {
+                "question": "É possível remarcar minha viagem marcada para o feriado de Padroeira de Feira de Santana Ba?",
+                "answer": "Sim, você pode remarcar sua viagem de forma simples pelo site ou pelo aplicativo da Buser, sem precisar fazer ligações ou ir até um guichê."
+            },
+            {
+                "question": "Quais são as tradições associadas ao feriado de Padroeira de Feira de Santana?",
+                "answer": "Durante o feriado, a comunidade se envolve em várias festividades, como missas, procissões e eventos culturais, que demonstram a devoção da população à santa, considerada um símbolo de proteção e esperança."
+            },
+            {
+                "question": "As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?",
+                "answer": "Sim, a Buser oferece poltronas reclináveis que foram projetadas para tornar suas viagens longas, incluindo as do feriado prolongado, bem mais confortáveis."
+            },
+            {
+                "question": "Quando ocorre o feriado de Padroeira de Feira de Santana?",
+                "answer": "O feriado em homenagem à Padroeira de Feira de Santana é comemorado todo ano no dia 26 de julho."
+            },
+            {
+                "question": "A compra de passagem pela Buser é segura?",
+                "answer": "Sim. A Buser adota um sistema de pagamento seguro e protege os dados dos clientes em todas as etapas da compra."
+            },
+            {
+                "question": "Preciso imprimir o bilhete da minha passagem?",
+                "answer": "Não. O bilhete é digital e fica disponível no seu e-mail e na sua conta da Buser, podendo ser apresentado diretamente pelo celular no momento do embarque."
+            },
+            {
+                "question": "Como recebo a confirmação da minha reserva?",
+                "answer": "Assim que o pagamento é aprovado, você recebe a confirmação por e-mail e o bilhete fica disponível na sua conta da Buser."
+            }
+        ]
+    },
+    {
+        "id": "thomas-2",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/padroeira-de-maceio-al",
+        "conteudo_gerado": "P: Quando é comemorado o feriado da Padroeira de Maceió?<br>R: O feriado em homenagem à Padroeira de Maceió, Nossa Senhora dos Prazeres, acontece todo ano no dia 27 de agosto.<br><br>P: Tenho atendimento se precisar de ajuda durante a viagem no feriado de Padroeira de Maceio Al?<br>R: Sim, a Buser disponibiliza atendimento humano 24 horas para esclarecer dúvidas e oferecer suporte em qualquer fase da sua viagem, mesmo durante os feriados.<br><br>P: Quais formas de pagamento a Buser aceita?<br>R: Você pode optar por pagamento com cartão de crédito, débito, Pix ou boleto, conforme as opções disponíveis para a rota que você escolher.<br><br>P: Como faço para comprar passagem pela Buser para viajar no feriado de Padroeira de Maceio Al?<br>R: Basta acessar o site ou aplicativo da Buser, procurar seu destino e selecionar o horário que preferir. Todo o processo de reserva é feito online, sem a necessidade de ir a um guichê.<br><br>P: Qual é o significado do feriado da Padroeira de Maceió?<br>R: Esse feriado é uma celebração religiosa que reflete a devoção dos fiéis à santa protetora da cidade, sendo um momento de reflexão e festividades que atrai muitos devotos.<br><br>P: É possível remarcar minha viagem marcada para o feriado de Padroeira de Maceio Al?<br>R: Sim, você pode remarcar de maneira simples pelo site ou app da Buser, sem precisar fazer ligações ou ir até um guichê.<br><br>P: Posso cancelar minha passagem se eu mudar meus planos para o feriado de Padroeira de Maceio Al?<br>R: Sim, a Buser oferece cancelamento grátis, que pode ser feito diretamente pelo site ou aplicativo, dentro do prazo estabelecido para a tarifa escolhida.",
+        "company_slug": "padroeira-de-maceio-al",
+        "faqs": [
+            {
+                "question": "Quando é comemorado o feriado da Padroeira de Maceió?",
+                "answer": "O feriado em homenagem à Padroeira de Maceió, Nossa Senhora dos Prazeres, acontece todo ano no dia 27 de agosto."
+            },
+            {
+                "question": "Tenho atendimento se precisar de ajuda durante a viagem no feriado de Padroeira de Maceio Al?",
+                "answer": "Sim, a Buser disponibiliza atendimento humano 24 horas para esclarecer dúvidas e oferecer suporte em qualquer fase da sua viagem, mesmo durante os feriados."
+            },
+            {
+                "question": "Quais formas de pagamento a Buser aceita?",
+                "answer": "Você pode optar por pagamento com cartão de crédito, débito, Pix ou boleto, conforme as opções disponíveis para a rota que você escolher."
+            },
+            {
+                "question": "Como faço para comprar passagem pela Buser para viajar no feriado de Padroeira de Maceio Al?",
+                "answer": "Basta acessar o site ou aplicativo da Buser, procurar seu destino e selecionar o horário que preferir. Todo o processo de reserva é feito online, sem a necessidade de ir a um guichê."
+            },
+            {
+                "question": "Qual é o significado do feriado da Padroeira de Maceió?",
+                "answer": "Esse feriado é uma celebração religiosa que reflete a devoção dos fiéis à santa protetora da cidade, sendo um momento de reflexão e festividades que atrai muitos devotos."
+            },
+            {
+                "question": "É possível remarcar minha viagem marcada para o feriado de Padroeira de Maceio Al?",
+                "answer": "Sim, você pode remarcar de maneira simples pelo site ou app da Buser, sem precisar fazer ligações ou ir até um guichê."
+            },
+            {
+                "question": "Posso cancelar minha passagem se eu mudar meus planos para o feriado de Padroeira de Maceio Al?",
+                "answer": "Sim, a Buser oferece cancelamento grátis, que pode ser feito diretamente pelo site ou aplicativo, dentro do prazo estabelecido para a tarifa escolhida."
+            }
+        ]
+    },
+    {
+        "id": "thomas-3",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/padroeira-de-santa-catarina",
+        "conteudo_gerado": "P: Quando ocorre o feriado em homenagem à Padroeira de Santa Catarina?<br>R: O feriado é comemorado anualmente no dia 25 de novembro.<br><br>P: Preciso imprimir o bilhete da minha passagem?<br>R: Não é necessário. O bilhete é digital e está disponível no seu e-mail e na sua conta da Buser, podendo ser apresentado diretamente pelo celular no momento do embarque.<br><br>P: Posso cancelar minha passagem se eu mudar meus planos para o feriado de Padroeira de Santa Catarina?<br>R: Sim, a Buser oferece cancelamento grátis, que pode ser feito diretamente pelo site ou aplicativo, respeitando o prazo estipulado para a tarifa escolhida.<br><br>P: Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Padroeira de Santa Catarina?<br>R: Durante os feriados, a demanda costuma ser maior, por isso é aconselhável comprar sua passagem com antecedência para ter mais opções de horários e preços.<br><br>P: A compra de passagem pela Buser é segura?<br>R: Sim, a Buser adota um processo de pagamento seguro e cuida da proteção dos dados dos usuários em todas as etapas.<br><br>P: Como faço para comprar passagem pela Buser para viajar no feriado de Padroeira de Santa Catarina?<br>R: Você só precisa acessar o site ou o aplicativo da Buser, procurar seu destino e escolher o horário que mais lhe agrada. Todo o processo de reserva é feito online, sem a necessidade de ir a um guichê.<br><br>P: Quais são algumas tradições associadas ao feriado de Padroeira de Santa Catarina?<br>R: As comemorações incluem procissões e celebrações religiosas, onde os fiéis se reúnem para homenagear Santa Catarina de Alexandria, buscando proteção e bênçãos.",
+        "company_slug": "padroeira-de-santa-catarina",
+        "faqs": [
+            {
+                "question": "Quando ocorre o feriado em homenagem à Padroeira de Santa Catarina?",
+                "answer": "O feriado é comemorado anualmente no dia 25 de novembro."
+            },
+            {
+                "question": "Preciso imprimir o bilhete da minha passagem?",
+                "answer": "Não é necessário. O bilhete é digital e está disponível no seu e-mail e na sua conta da Buser, podendo ser apresentado diretamente pelo celular no momento do embarque."
+            },
+            {
+                "question": "Posso cancelar minha passagem se eu mudar meus planos para o feriado de Padroeira de Santa Catarina?",
+                "answer": "Sim, a Buser oferece cancelamento grátis, que pode ser feito diretamente pelo site ou aplicativo, respeitando o prazo estipulado para a tarifa escolhida."
+            },
+            {
+                "question": "Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Padroeira de Santa Catarina?",
+                "answer": "Durante os feriados, a demanda costuma ser maior, por isso é aconselhável comprar sua passagem com antecedência para ter mais opções de horários e preços."
+            },
+            {
+                "question": "A compra de passagem pela Buser é segura?",
+                "answer": "Sim, a Buser adota um processo de pagamento seguro e cuida da proteção dos dados dos usuários em todas as etapas."
+            },
+            {
+                "question": "Como faço para comprar passagem pela Buser para viajar no feriado de Padroeira de Santa Catarina?",
+                "answer": "Você só precisa acessar o site ou o aplicativo da Buser, procurar seu destino e escolher o horário que mais lhe agrada. Todo o processo de reserva é feito online, sem a necessidade de ir a um guichê."
+            },
+            {
+                "question": "Quais são algumas tradições associadas ao feriado de Padroeira de Santa Catarina?",
+                "answer": "As comemorações incluem procissões e celebrações religiosas, onde os fiéis se reúnem para homenagear Santa Catarina de Alexandria, buscando proteção e bênçãos."
+            }
+        ]
+    },
+    {
+        "id": "thomas-4",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/fundacao-do-mato-grosso-do-sul",
+        "conteudo_gerado": "P: Tenho atendimento se precisar de ajuda durante a viagem no feriado de Fundacao do Mato Grosso do Sul?<br>R: Sim, a Buser tem um atendimento humano disponível 24 horas para esclarecer dúvidas e oferecer suporte em qualquer etapa da sua viagem, incluindo os feriados.<br><br>P: Quando é o feriado da Fundação do Mato Grosso do Sul?<br>R: O feriado da Fundação do Mato Grosso do Sul é comemorado todo ano no dia 11 de outubro.<br><br>P: Como é comemorado o feriado da Fundação do Mato Grosso do Sul?<br>R: Esse feriado é celebrado com diversas festividades que exaltam a identidade e a cultura sul-mato-grossense, incluindo música, dança e pratos típicos.<br><br>P: Posso cancelar minha passagem se eu mudar meus planos para o feriado de Fundacao do Mato Grosso do Sul?<br>R: Sim, a Buser oferece cancelamento grátis, que pode ser feito diretamente pelo site ou pelo aplicativo, respeitando o prazo da tarifa escolhida.<br><br>P: Quais formas de pagamento a Buser aceita?<br>R: Você pode utilizar cartão de crédito, débito, Pix ou boleto, dependendo das opções disponíveis para a rota que você escolher.<br><br>P: Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Fundacao do Mato Grosso do Sul?<br>R: Como a demanda costuma ser maior em feriados, é recomendável comprar sua passagem com antecedência para ter mais opções de horários e preços.<br><br>P: Como recebo a confirmação da minha reserva?<br>R: Assim que o pagamento é aprovado, você recebe a confirmação por e-mail e o bilhete fica disponível na sua conta da Buser.",
+        "company_slug": "fundacao-do-mato-grosso-do-sul",
+        "faqs": [
+            {
+                "question": "Tenho atendimento se precisar de ajuda durante a viagem no feriado de Fundacao do Mato Grosso do Sul?",
+                "answer": "Sim, a Buser tem um atendimento humano disponível 24 horas para esclarecer dúvidas e oferecer suporte em qualquer etapa da sua viagem, incluindo os feriados."
+            },
+            {
+                "question": "Quando é o feriado da Fundação do Mato Grosso do Sul?",
+                "answer": "O feriado da Fundação do Mato Grosso do Sul é comemorado todo ano no dia 11 de outubro."
+            },
+            {
+                "question": "Como é comemorado o feriado da Fundação do Mato Grosso do Sul?",
+                "answer": "Esse feriado é celebrado com diversas festividades que exaltam a identidade e a cultura sul-mato-grossense, incluindo música, dança e pratos típicos."
+            },
+            {
+                "question": "Posso cancelar minha passagem se eu mudar meus planos para o feriado de Fundacao do Mato Grosso do Sul?",
+                "answer": "Sim, a Buser oferece cancelamento grátis, que pode ser feito diretamente pelo site ou pelo aplicativo, respeitando o prazo da tarifa escolhida."
+            },
+            {
+                "question": "Quais formas de pagamento a Buser aceita?",
+                "answer": "Você pode utilizar cartão de crédito, débito, Pix ou boleto, dependendo das opções disponíveis para a rota que você escolher."
+            },
+            {
+                "question": "Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Fundacao do Mato Grosso do Sul?",
+                "answer": "Como a demanda costuma ser maior em feriados, é recomendável comprar sua passagem com antecedência para ter mais opções de horários e preços."
+            },
+            {
+                "question": "Como recebo a confirmação da minha reserva?",
+                "answer": "Assim que o pagamento é aprovado, você recebe a confirmação por e-mail e o bilhete fica disponível na sua conta da Buser."
+            }
+        ]
+    },
+    {
+        "id": "thomas-5",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/fundacao-do-amapa",
+        "conteudo_gerado": "P: Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Fundacao do Amapa?<br>R: Nos feriados, a demanda costuma ser alta, então é uma boa ideia comprar sua passagem com antecedência. Assim, você terá mais opções de horários e preços.<br><br>P: Como recebo a confirmação da minha reserva?<br>R: Assim que o pagamento for aprovado, você receberá a confirmação por e-mail, e o bilhete ficará disponível na sua conta da Buser.<br><br>P: A compra de passagem pela Buser é segura?<br>R: Sim, a Buser adota um processo de pagamento seguro e protege os dados dos usuários em todas as etapas da compra.<br><br>P: Quando é comemorado o feriado de Fundação do Amapá?<br>R: O feriado de Fundação do Amapá é comemorado anualmente no dia 13 de setembro.<br><br>P: Qual é a importância do feriado de Fundação do Amapá?<br>R: Esse feriado celebra a criação do estado e é uma oportunidade para a população refletir sobre sua identidade e as tradições culturais da região.<br><br>P: Como faço para comprar passagem pela Buser para viajar no feriado de Fundacao do Amapa?<br>R: Você pode acessar o site ou o aplicativo da Buser, procurar seu destino e escolher o horário que preferir. Todo o processo de reserva é feito online, sem necessidade de ir a um guichê.<br><br>P: As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?<br>R: Sim, a Buser oferece poltronas reclináveis projetadas para proporcionar mais conforto em viagens longas, como aquelas durante feriados prolongados.",
+        "company_slug": "fundacao-do-amapa",
+        "faqs": [
+            {
+                "question": "Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Fundacao do Amapa?",
+                "answer": "Nos feriados, a demanda costuma ser alta, então é uma boa ideia comprar sua passagem com antecedência. Assim, você terá mais opções de horários e preços."
+            },
+            {
+                "question": "Como recebo a confirmação da minha reserva?",
+                "answer": "Assim que o pagamento for aprovado, você receberá a confirmação por e-mail, e o bilhete ficará disponível na sua conta da Buser."
+            },
+            {
+                "question": "A compra de passagem pela Buser é segura?",
+                "answer": "Sim, a Buser adota um processo de pagamento seguro e protege os dados dos usuários em todas as etapas da compra."
+            },
+            {
+                "question": "Quando é comemorado o feriado de Fundação do Amapá?",
+                "answer": "O feriado de Fundação do Amapá é comemorado anualmente no dia 13 de setembro."
+            },
+            {
+                "question": "Qual é a importância do feriado de Fundação do Amapá?",
+                "answer": "Esse feriado celebra a criação do estado e é uma oportunidade para a população refletir sobre sua identidade e as tradições culturais da região."
+            },
+            {
+                "question": "Como faço para comprar passagem pela Buser para viajar no feriado de Fundacao do Amapa?",
+                "answer": "Você pode acessar o site ou o aplicativo da Buser, procurar seu destino e escolher o horário que preferir. Todo o processo de reserva é feito online, sem necessidade de ir a um guichê."
+            },
+            {
+                "question": "As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?",
+                "answer": "Sim, a Buser oferece poltronas reclináveis projetadas para proporcionar mais conforto em viagens longas, como aquelas durante feriados prolongados."
+            }
+        ]
+    },
+    {
+        "id": "thomas-6",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/dia-da-adesao-do-maranhao",
+        "conteudo_gerado": "P: Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Dia da Adesao do Maranhao?<br>R: Durante feriados, a demanda costuma ser maior, então é uma boa ideia adquirir sua passagem com antecedência. Assim, você terá mais opções de horários e preços.<br><br>P: Qual é o significado do Dia da Adesão do Maranhão?<br>R: O Dia da Adesão do Maranhão celebra a incorporação do estado à Federação Brasileira, simbolizando a união e o fortalecimento da identidade do povo maranhense.<br><br>P: Posso cancelar minha passagem se eu mudar meus planos para o feriado de Dia da Adesao do Maranhao?<br>R: Sim, a Buser oferece cancelamento sem custos, que pode ser feito diretamente pelo site ou aplicativo, desde que esteja dentro do prazo estipulado para a tarifa que você escolheu.<br><br>P: Como faço para comprar passagem pela Buser para viajar no feriado de Dia da Adesao do Maranhao?<br>R: Para comprar sua passagem, basta acessar o site ou aplicativo da Buser, procurar o seu destino e selecionar o horário que preferir. Todo o processo de reserva é online, sem a necessidade de ir a um guichê.<br><br>P: As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?<br>R: Com certeza, a Buser dispõe de poltronas reclináveis, projetadas para garantir mais conforto em viagens mais longas, como as que ocorrem em feriados prolongados.<br><br>P: É possível remarcar minha viagem marcada para o feriado de Dia da Adesao do Maranhao?<br>R: Sim, você pode remarcar sua viagem de maneira simples pelo site ou aplicativo da Buser, sem precisar fazer uma ligação ou ir a um guichê.<br><br>P: Quando é comemorado o feriado de Dia da Adesão do Maranhão?<br>R: O feriado de Dia da Adesão do Maranhão é celebrado todo ano no dia 28 de julho.",
+        "company_slug": "dia-da-adesao-do-maranhao",
+        "faqs": [
+            {
+                "question": "Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Dia da Adesao do Maranhao?",
+                "answer": "Durante feriados, a demanda costuma ser maior, então é uma boa ideia adquirir sua passagem com antecedência. Assim, você terá mais opções de horários e preços."
+            },
+            {
+                "question": "Qual é o significado do Dia da Adesão do Maranhão?",
+                "answer": "O Dia da Adesão do Maranhão celebra a incorporação do estado à Federação Brasileira, simbolizando a união e o fortalecimento da identidade do povo maranhense."
+            },
+            {
+                "question": "Posso cancelar minha passagem se eu mudar meus planos para o feriado de Dia da Adesao do Maranhao?",
+                "answer": "Sim, a Buser oferece cancelamento sem custos, que pode ser feito diretamente pelo site ou aplicativo, desde que esteja dentro do prazo estipulado para a tarifa que você escolheu."
+            },
+            {
+                "question": "Como faço para comprar passagem pela Buser para viajar no feriado de Dia da Adesao do Maranhao?",
+                "answer": "Para comprar sua passagem, basta acessar o site ou aplicativo da Buser, procurar o seu destino e selecionar o horário que preferir. Todo o processo de reserva é online, sem a necessidade de ir a um guichê."
+            },
+            {
+                "question": "As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?",
+                "answer": "Com certeza, a Buser dispõe de poltronas reclináveis, projetadas para garantir mais conforto em viagens mais longas, como as que ocorrem em feriados prolongados."
+            },
+            {
+                "question": "É possível remarcar minha viagem marcada para o feriado de Dia da Adesao do Maranhao?",
+                "answer": "Sim, você pode remarcar sua viagem de maneira simples pelo site ou aplicativo da Buser, sem precisar fazer uma ligação ou ir a um guichê."
+            },
+            {
+                "question": "Quando é comemorado o feriado de Dia da Adesão do Maranhão?",
+                "answer": "O feriado de Dia da Adesão do Maranhão é celebrado todo ano no dia 28 de julho."
+            }
+        ]
+    },
+    {
+        "id": "thomas-7",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/data-magna-do-ceara",
+        "conteudo_gerado": "P: As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?<br>R: Sim, os ônibus da Buser têm poltronas reclináveis projetadas para proporcionar mais conforto em viagens longas, como durante os feriados prolongados.<br><br>P: Qual é o significado da Data Magna do Ceará?<br>R: A Data Magna do Ceará celebra a assinatura da Constituição do Estado, sendo um importante marco de autonomia e identidade para os cearenses.<br><br>P: Quando é comemorado o feriado de Data Magna do Ceará?<br>R: O feriado de Data Magna do Ceará acontece todo ano no dia 25 de março.<br><br>P: Preciso imprimir o bilhete da minha passagem?<br>R: Não é necessário. O bilhete é digital e está disponível no seu e-mail e na sua conta da Buser, podendo ser mostrado diretamente pelo celular no momento do embarque.<br><br>P: Posso cancelar minha passagem se eu mudar meus planos para o feriado de Data Magna do Ceara?<br>R: Sim, a Buser oferece cancelamento grátis pelo site ou aplicativo, dentro do prazo definido para a tarifa escolhida.<br><br>P: A compra de passagem pela Buser é segura?<br>R: Sim. A Buser adota um processo de pagamento seguro e protege os dados dos clientes em todas as etapas da compra.<br><br>P: É possível remarcar minha viagem marcada para o feriado de Data Magna do Ceara?<br>R: Sim, você pode remarcar sua viagem de maneira simples pelo site ou app da Buser, sem a necessidade de ligar ou ir a um guichê.",
+        "company_slug": "data-magna-do-ceara",
+        "faqs": [
+            {
+                "question": "As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?",
+                "answer": "Sim, os ônibus da Buser têm poltronas reclináveis projetadas para proporcionar mais conforto em viagens longas, como durante os feriados prolongados."
+            },
+            {
+                "question": "Qual é o significado da Data Magna do Ceará?",
+                "answer": "A Data Magna do Ceará celebra a assinatura da Constituição do Estado, sendo um importante marco de autonomia e identidade para os cearenses."
+            },
+            {
+                "question": "Quando é comemorado o feriado de Data Magna do Ceará?",
+                "answer": "O feriado de Data Magna do Ceará acontece todo ano no dia 25 de março."
+            },
+            {
+                "question": "Preciso imprimir o bilhete da minha passagem?",
+                "answer": "Não é necessário. O bilhete é digital e está disponível no seu e-mail e na sua conta da Buser, podendo ser mostrado diretamente pelo celular no momento do embarque."
+            },
+            {
+                "question": "Posso cancelar minha passagem se eu mudar meus planos para o feriado de Data Magna do Ceara?",
+                "answer": "Sim, a Buser oferece cancelamento grátis pelo site ou aplicativo, dentro do prazo definido para a tarifa escolhida."
+            },
+            {
+                "question": "A compra de passagem pela Buser é segura?",
+                "answer": "Sim. A Buser adota um processo de pagamento seguro e protege os dados dos clientes em todas as etapas da compra."
+            },
+            {
+                "question": "É possível remarcar minha viagem marcada para o feriado de Data Magna do Ceara?",
+                "answer": "Sim, você pode remarcar sua viagem de maneira simples pelo site ou app da Buser, sem a necessidade de ligar ou ir a um guichê."
+            }
+        ]
+    },
+    {
+        "id": "thomas-8",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/construcao-de-goiania",
+        "conteudo_gerado": "P: Quando ocorre o feriado de Construcao de Goiania?<br>R: O feriado de Construcao de Goiania é comemorado sempre na primeira semana de julho.<br><br>P: Preciso imprimir o bilhete da minha passagem?<br>R: Não é necessário. O bilhete é digital e fica acessível no seu e-mail e na sua conta da Buser, podendo ser mostrado diretamente pelo celular no embarque.<br><br>P: Como faço para comprar passagem pela Buser para viajar no feriado de Construcao de Goiania?<br>R: Basta acessar o site ou o aplicativo da Buser, procurar seu destino e escolher o horário que mais lhe agrada. Todo o processo de reserva é feito online, sem necessidade de ir a um guichê.<br><br>P: Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Construcao de Goiania?<br>R: Durante feriados, a demanda costuma ser maior, então é uma boa ideia comprar sua passagem com antecedência para ter mais opções de horários e preços.<br><br>P: Qual a origem do feriado de Construcao de Goiania?<br>R: O feriado de Construcao de Goiania celebra a fundação da cidade, destacando a importância da arquitetura e do urbanismo na sua criação.<br><br>P: Quais formas de pagamento a Buser aceita?<br>R: Você pode efetuar o pagamento com cartão de crédito, débito, Pix ou boleto, dependendo das opções disponíveis para a rota que você escolher.<br><br>P: Como recebo a confirmação da minha reserva?<br>R: Assim que o pagamento é aprovado, você receberá a confirmação por e-mail e o bilhete ficará disponível na sua conta da Buser.",
+        "company_slug": "construcao-de-goiania",
+        "faqs": [
+            {
+                "question": "Quando ocorre o feriado de Construcao de Goiania?",
+                "answer": "O feriado de Construcao de Goiania é comemorado sempre na primeira semana de julho."
+            },
+            {
+                "question": "Preciso imprimir o bilhete da minha passagem?",
+                "answer": "Não é necessário. O bilhete é digital e fica acessível no seu e-mail e na sua conta da Buser, podendo ser mostrado diretamente pelo celular no embarque."
+            },
+            {
+                "question": "Como faço para comprar passagem pela Buser para viajar no feriado de Construcao de Goiania?",
+                "answer": "Basta acessar o site ou o aplicativo da Buser, procurar seu destino e escolher o horário que mais lhe agrada. Todo o processo de reserva é feito online, sem necessidade de ir a um guichê."
+            },
+            {
+                "question": "Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Construcao de Goiania?",
+                "answer": "Durante feriados, a demanda costuma ser maior, então é uma boa ideia comprar sua passagem com antecedência para ter mais opções de horários e preços."
+            },
+            {
+                "question": "Qual a origem do feriado de Construcao de Goiania?",
+                "answer": "O feriado de Construcao de Goiania celebra a fundação da cidade, destacando a importância da arquitetura e do urbanismo na sua criação."
+            },
+            {
+                "question": "Quais formas de pagamento a Buser aceita?",
+                "answer": "Você pode efetuar o pagamento com cartão de crédito, débito, Pix ou boleto, dependendo das opções disponíveis para a rota que você escolher."
+            },
+            {
+                "question": "Como recebo a confirmação da minha reserva?",
+                "answer": "Assim que o pagamento é aprovado, você receberá a confirmação por e-mail e o bilhete ficará disponível na sua conta da Buser."
+            }
+        ]
+    },
+    {
+        "id": "thomas-9",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/aniversario-do-tocantins",
+        "conteudo_gerado": "P: Qual é a origem do feriado de Aniversário do Tocantins?<br>R: Esse feriado celebra a criação do estado do Tocantins, que foi oficialmente inaugurado em 5 de outubro de 1988.<br><br>P: Quando ocorre o feriado de Aniversário do Tocantins?<br>R: O feriado de Aniversário do Tocantins é celebrado no dia 5 de outubro.<br><br>P: Tenho atendimento se precisar de ajuda durante a viagem no feriado de Aniversario do Tocantins?<br>R: Sim, a Buser disponibiliza atendimento humano 24 horas para esclarecer dúvidas e ajudar em todas as etapas da sua viagem, incluindo durante os feriados.<br><br>P: Preciso imprimir o bilhete da minha passagem?<br>R: Não precisa. O bilhete é digital e fica acessível no seu e-mail e na sua conta da Buser, podendo ser apresentado diretamente pelo celular ao embarcar.<br><br>P: Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Aniversario do Tocantins?<br>R: Como a demanda costuma ser maior em feriados, é aconselhável comprar sua passagem com antecedência para ter mais opções de horários e preços.<br><br>P: As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?<br>R: Sim, a Buser oferece poltronas reclináveis projetadas para proporcionar mais conforto em viagens mais longas, como as durante feriados prolongados.<br><br>P: Como recebo a confirmação da minha reserva?<br>R: Assim que o pagamento for aprovado, você receberá a confirmação por e-mail e seu bilhete ficará disponível na sua conta da Buser.",
+        "company_slug": "aniversario-do-tocantins",
+        "faqs": [
+            {
+                "question": "Qual é a origem do feriado de Aniversário do Tocantins?",
+                "answer": "Esse feriado celebra a criação do estado do Tocantins, que foi oficialmente inaugurado em 5 de outubro de 1988."
+            },
+            {
+                "question": "Quando ocorre o feriado de Aniversário do Tocantins?",
+                "answer": "O feriado de Aniversário do Tocantins é celebrado no dia 5 de outubro."
+            },
+            {
+                "question": "Tenho atendimento se precisar de ajuda durante a viagem no feriado de Aniversario do Tocantins?",
+                "answer": "Sim, a Buser disponibiliza atendimento humano 24 horas para esclarecer dúvidas e ajudar em todas as etapas da sua viagem, incluindo durante os feriados."
+            },
+            {
+                "question": "Preciso imprimir o bilhete da minha passagem?",
+                "answer": "Não precisa. O bilhete é digital e fica acessível no seu e-mail e na sua conta da Buser, podendo ser apresentado diretamente pelo celular ao embarcar."
+            },
+            {
+                "question": "Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Aniversario do Tocantins?",
+                "answer": "Como a demanda costuma ser maior em feriados, é aconselhável comprar sua passagem com antecedência para ter mais opções de horários e preços."
+            },
+            {
+                "question": "As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?",
+                "answer": "Sim, a Buser oferece poltronas reclináveis projetadas para proporcionar mais conforto em viagens mais longas, como as durante feriados prolongados."
+            },
+            {
+                "question": "Como recebo a confirmação da minha reserva?",
+                "answer": "Assim que o pagamento for aprovado, você receberá a confirmação por e-mail e seu bilhete ficará disponível na sua conta da Buser."
+            }
+        ]
+    },
+    {
+        "id": "thomas-10",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/aniversario-do-parana",
+        "conteudo_gerado": "P: Como recebo a confirmação da minha reserva?<br>R: Assim que o pagamento for aprovado, você receberá a confirmação por e-mail e o bilhete ficará disponível na sua conta da Buser.<br><br>P: Qual a importância do feriado de Aniversário do Paraná?<br>R: Esse feriado celebra a criação do estado, proporcionando aos paranaenses uma chance de refletir sobre sua história e cultura, além de valorizar as tradições locais.<br><br>P: Quando é comemorado o feriado de Aniversário do Paraná?<br>R: O feriado de Aniversário do Paraná ocorre todo ano no dia 19 de dezembro.<br><br>P: É possível remarcar minha viagem marcada para o feriado de Aniversario do Parana?<br>R: Sim, você pode remarcar sua viagem de forma simples pelo site ou app da Buser, sem a necessidade de fazer ligações ou ir até um guichê.<br><br>P: Tenho atendimento se precisar de ajuda durante a viagem no feriado de Aniversario do Parana?<br>R: Sim, a Buser conta com atendimento humano disponível 24 horas para esclarecer dúvidas e ajudar em qualquer parte da sua viagem, incluindo durante os feriados.<br><br>P: Posso cancelar minha passagem se eu mudar meus planos para o feriado de Aniversario do Parana?<br>R: Sim, a Buser oferece cancelamento grátis diretamente pelo site ou aplicativo, respeitando o prazo estipulado para a tarifa que você escolheu.<br><br>P: Quais formas de pagamento a Buser aceita?<br>R: Você pode optar por pagar com cartão de crédito, débito, Pix ou boleto, dependendo das opções disponíveis para a sua rota.",
+        "company_slug": "aniversario-do-parana",
+        "faqs": [
+            {
+                "question": "Como recebo a confirmação da minha reserva?",
+                "answer": "Assim que o pagamento for aprovado, você receberá a confirmação por e-mail e o bilhete ficará disponível na sua conta da Buser."
+            },
+            {
+                "question": "Qual a importância do feriado de Aniversário do Paraná?",
+                "answer": "Esse feriado celebra a criação do estado, proporcionando aos paranaenses uma chance de refletir sobre sua história e cultura, além de valorizar as tradições locais."
+            },
+            {
+                "question": "Quando é comemorado o feriado de Aniversário do Paraná?",
+                "answer": "O feriado de Aniversário do Paraná ocorre todo ano no dia 19 de dezembro."
+            },
+            {
+                "question": "É possível remarcar minha viagem marcada para o feriado de Aniversario do Parana?",
+                "answer": "Sim, você pode remarcar sua viagem de forma simples pelo site ou app da Buser, sem a necessidade de fazer ligações ou ir até um guichê."
+            },
+            {
+                "question": "Tenho atendimento se precisar de ajuda durante a viagem no feriado de Aniversario do Parana?",
+                "answer": "Sim, a Buser conta com atendimento humano disponível 24 horas para esclarecer dúvidas e ajudar em qualquer parte da sua viagem, incluindo durante os feriados."
+            },
+            {
+                "question": "Posso cancelar minha passagem se eu mudar meus planos para o feriado de Aniversario do Parana?",
+                "answer": "Sim, a Buser oferece cancelamento grátis diretamente pelo site ou aplicativo, respeitando o prazo estipulado para a tarifa que você escolheu."
+            },
+            {
+                "question": "Quais formas de pagamento a Buser aceita?",
+                "answer": "Você pode optar por pagar com cartão de crédito, débito, Pix ou boleto, dependendo das opções disponíveis para a sua rota."
+            }
+        ]
+    },
+    {
+        "id": "thomas-11",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/aniversario-de-sergipe",
+        "conteudo_gerado": "P: Quais formas de pagamento a Buser aceita?<br>R: Você pode optar por pagamento com cartão de crédito, débito, Pix ou boleto, de acordo com as opções disponíveis para a rota que escolher.<br><br>P: Tenho atendimento se precisar de ajuda durante a viagem no feriado de Aniversario de Sergipe?<br>R: Com certeza! A Buser disponibiliza atendimento humano 24 horas para esclarecer dúvidas e oferecer suporte em todas as etapas da sua viagem, incluindo feriados.<br><br>P: Como recebo a confirmação da minha reserva?<br>R: Assim que o pagamento for aprovado, você receberá a confirmação por e-mail e o bilhete estará disponível na sua conta Buser.<br><br>P: Quais são as tradições comuns durante o feriado de Aniversário de Sergipe?<br>R: Neste feriado, os sergipanos costumam organizar várias festividades e eventos que celebram a rica história e cultura do estado.<br><br>P: Quando é comemorado o feriado de Aniversário de Sergipe?<br>R: O feriado de Aniversário de Sergipe é comemorado todos os anos no dia 8 de julho.<br><br>P: As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?<br>R: Sim, a Buser oferece poltronas reclináveis que foram projetadas para proporcionar mais conforto em viagens prolongadas, como as durante feriados.<br><br>P: Como faço para comprar passagem pela Buser para viajar no feriado de Aniversario de Sergipe?<br>R: É simples! Acesse o site ou o aplicativo da Buser, busque seu destino e escolha o horário que mais lhe agrada. Todo o processo de reserva é feito online, sem necessidade de ir a um guichê.",
+        "company_slug": "aniversario-de-sergipe",
+        "faqs": [
+            {
+                "question": "Quais formas de pagamento a Buser aceita?",
+                "answer": "Você pode optar por pagamento com cartão de crédito, débito, Pix ou boleto, de acordo com as opções disponíveis para a rota que escolher."
+            },
+            {
+                "question": "Tenho atendimento se precisar de ajuda durante a viagem no feriado de Aniversario de Sergipe?",
+                "answer": "Com certeza! A Buser disponibiliza atendimento humano 24 horas para esclarecer dúvidas e oferecer suporte em todas as etapas da sua viagem, incluindo feriados."
+            },
+            {
+                "question": "Como recebo a confirmação da minha reserva?",
+                "answer": "Assim que o pagamento for aprovado, você receberá a confirmação por e-mail e o bilhete estará disponível na sua conta Buser."
+            },
+            {
+                "question": "Quais são as tradições comuns durante o feriado de Aniversário de Sergipe?",
+                "answer": "Neste feriado, os sergipanos costumam organizar várias festividades e eventos que celebram a rica história e cultura do estado."
+            },
+            {
+                "question": "Quando é comemorado o feriado de Aniversário de Sergipe?",
+                "answer": "O feriado de Aniversário de Sergipe é comemorado todos os anos no dia 8 de julho."
+            },
+            {
+                "question": "As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?",
+                "answer": "Sim, a Buser oferece poltronas reclináveis que foram projetadas para proporcionar mais conforto em viagens prolongadas, como as durante feriados."
+            },
+            {
+                "question": "Como faço para comprar passagem pela Buser para viajar no feriado de Aniversario de Sergipe?",
+                "answer": "É simples! Acesse o site ou o aplicativo da Buser, busque seu destino e escolha o horário que mais lhe agrada. Todo o processo de reserva é feito online, sem necessidade de ir a um guichê."
+            }
+        ]
+    },
+    {
+        "id": "thomas-12",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/aniversario-de-roraima",
+        "conteudo_gerado": "P: Posso cancelar minha passagem se eu mudar meus planos para o feriado de Aniversario de Roraima?<br>R: Sim, a Buser oferece cancelamento grátis, que pode ser feito facilmente pelo site ou aplicativo, dentro do prazo definido para a tarifa escolhida.<br><br>P: Quando ocorre o feriado de Aniversário de Roraima?<br>R: O feriado de Aniversário de Roraima é comemorado todo ano no dia 5 de outubro.<br><br>P: Como faço para comprar passagem pela Buser para viajar no feriado de Aniversario de Roraima?<br>R: É simples! Acesse o site ou o aplicativo da Buser, busque seu destino e escolha o horário que mais te agrada. Todo o processo de reserva é feito online, sem a necessidade de visitar um guichê.<br><br>P: É possível remarcar minha viagem marcada para o feriado de Aniversario de Roraima?<br>R: Sim, você pode remarcar sua viagem de maneira prática pelo site ou aplicativo da Buser, sem precisar fazer uma ligação ou ir a um guichê.<br><br>P: Quais são as tradições associadas ao feriado de Aniversário de Roraima?<br>R: As celebrações incluem eventos culturais e artísticos que ressaltam as tradições locais e a identidade de Roraima.<br><br>P: Preciso imprimir o bilhete da minha passagem?<br>R: Não é necessário. O bilhete é digital e fica disponível no seu e-mail e na sua conta da Buser, podendo ser mostrado diretamente pelo celular no momento do embarque.<br><br>P: Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Aniversario de Roraima?<br>R: Como a demanda costuma aumentar em feriados, é recomendável adquirir sua passagem com antecedência para ter mais opções de horários e preços.",
+        "company_slug": "aniversario-de-roraima",
+        "faqs": [
+            {
+                "question": "Posso cancelar minha passagem se eu mudar meus planos para o feriado de Aniversario de Roraima?",
+                "answer": "Sim, a Buser oferece cancelamento grátis, que pode ser feito facilmente pelo site ou aplicativo, dentro do prazo definido para a tarifa escolhida."
+            },
+            {
+                "question": "Quando ocorre o feriado de Aniversário de Roraima?",
+                "answer": "O feriado de Aniversário de Roraima é comemorado todo ano no dia 5 de outubro."
+            },
+            {
+                "question": "Como faço para comprar passagem pela Buser para viajar no feriado de Aniversario de Roraima?",
+                "answer": "É simples! Acesse o site ou o aplicativo da Buser, busque seu destino e escolha o horário que mais te agrada. Todo o processo de reserva é feito online, sem a necessidade de visitar um guichê."
+            },
+            {
+                "question": "É possível remarcar minha viagem marcada para o feriado de Aniversario de Roraima?",
+                "answer": "Sim, você pode remarcar sua viagem de maneira prática pelo site ou aplicativo da Buser, sem precisar fazer uma ligação ou ir a um guichê."
+            },
+            {
+                "question": "Quais são as tradições associadas ao feriado de Aniversário de Roraima?",
+                "answer": "As celebrações incluem eventos culturais e artísticos que ressaltam as tradições locais e a identidade de Roraima."
+            },
+            {
+                "question": "Preciso imprimir o bilhete da minha passagem?",
+                "answer": "Não é necessário. O bilhete é digital e fica disponível no seu e-mail e na sua conta da Buser, podendo ser mostrado diretamente pelo celular no momento do embarque."
+            },
+            {
+                "question": "Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Aniversario de Roraima?",
+                "answer": "Como a demanda costuma aumentar em feriados, é recomendável adquirir sua passagem com antecedência para ter mais opções de horários e preços."
+            }
+        ]
+    },
+    {
+        "id": "thomas-13",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/aniversario-de-rondonia",
+        "conteudo_gerado": "P: Preciso imprimir o bilhete da minha passagem?<br>R: Não é necessário. O bilhete é digital e está disponível no seu e-mail e na sua conta da Buser, podendo ser apresentado diretamente pelo celular no momento do embarque.<br><br>P: Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Aniversario de Rondonia?<br>R: Durante feriados, a demanda costuma ser mais alta, então é uma boa ideia comprar sua passagem com antecedência para ter acesso a mais opções de horários e preços.<br><br>P: Quando é comemorado o feriado de Aniversário de Rondônia?<br>R: O Aniversário de Rondônia é celebrado todo ano no dia 4 de janeiro.<br><br>P: Tenho atendimento se precisar de ajuda durante a viagem no feriado de Aniversario de Rondonia?<br>R: Sim, a Buser disponibiliza atendimento humano 24 horas para esclarecer dúvidas e auxiliar em qualquer parte da sua viagem, inclusive durante os feriados.<br><br>P: É possível remarcar minha viagem marcada para o feriado de Aniversario de Rondonia?<br>R: Sim, você pode remarcar sua viagem de maneira simples pelo site ou pelo app da Buser, sem a necessidade de fazer uma ligação ou ir até um guichê.<br><br>P: Qual é o significado do feriado de Aniversário de Rondônia?<br>R: Esse feriado representa a criação do estado e simboliza a luta e o progresso da região, sendo uma chance para refletir sobre a identidade e a cultura local.<br><br>P: As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?<br>R: Sim, a Buser oferece poltronas reclináveis projetadas para proporcionar mais conforto em viagens longas, como as que acontecem durante feriados prolongados.",
+        "company_slug": "aniversario-de-rondonia",
+        "faqs": [
+            {
+                "question": "Preciso imprimir o bilhete da minha passagem?",
+                "answer": "Não é necessário. O bilhete é digital e está disponível no seu e-mail e na sua conta da Buser, podendo ser apresentado diretamente pelo celular no momento do embarque."
+            },
+            {
+                "question": "Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Aniversario de Rondonia?",
+                "answer": "Durante feriados, a demanda costuma ser mais alta, então é uma boa ideia comprar sua passagem com antecedência para ter acesso a mais opções de horários e preços."
+            },
+            {
+                "question": "Quando é comemorado o feriado de Aniversário de Rondônia?",
+                "answer": "O Aniversário de Rondônia é celebrado todo ano no dia 4 de janeiro."
+            },
+            {
+                "question": "Tenho atendimento se precisar de ajuda durante a viagem no feriado de Aniversario de Rondonia?",
+                "answer": "Sim, a Buser disponibiliza atendimento humano 24 horas para esclarecer dúvidas e auxiliar em qualquer parte da sua viagem, inclusive durante os feriados."
+            },
+            {
+                "question": "É possível remarcar minha viagem marcada para o feriado de Aniversario de Rondonia?",
+                "answer": "Sim, você pode remarcar sua viagem de maneira simples pelo site ou pelo app da Buser, sem a necessidade de fazer uma ligação ou ir até um guichê."
+            },
+            {
+                "question": "Qual é o significado do feriado de Aniversário de Rondônia?",
+                "answer": "Esse feriado representa a criação do estado e simboliza a luta e o progresso da região, sendo uma chance para refletir sobre a identidade e a cultura local."
+            },
+            {
+                "question": "As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?",
+                "answer": "Sim, a Buser oferece poltronas reclináveis projetadas para proporcionar mais conforto em viagens longas, como as que acontecem durante feriados prolongados."
+            }
+        ]
+    },
+    {
+        "id": "thomas-14",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/aniversario-da-paraiba",
+        "conteudo_gerado": "P: Quais formas de pagamento a Buser aceita?<br>R: Você pode optar por cartão de crédito, débito, Pix ou boleto, dependendo das opções disponíveis para o trajeto que escolheu.<br><br>P: Preciso imprimir o bilhete da minha passagem?<br>R: Não é necessário. O bilhete é digital e fica disponível no seu e-mail e na sua conta da Buser, podendo ser mostrado diretamente pelo celular no momento do embarque.<br><br>P: Como faço para comprar passagem pela Buser para viajar no feriado de Aniversario da Paraiba?<br>R: Basta acessar o site ou o aplicativo da Buser, procurar seu destino e escolher o horário que mais lhe agrada. Todo o processo de reserva é feito online, sem a necessidade de visitar um guichê.<br><br>P: A compra de passagem pela Buser é segura?<br>R: Sim. A Buser adota um processo de pagamento seguro e mantém a proteção dos dados dos usuários em todas as etapas.<br><br>P: Quais são as tradições associadas ao Aniversário da Paraíba?<br>R: As celebrações do Aniversário da Paraíba incluem eventos culturais e confraternizações que ressaltam a rica cultura e história do estado, prestando homenagem à identidade local.<br><br>P: Quando é comemorado o feriado de Aniversário da Paraíba?<br>R: O feriado de Aniversário da Paraíba é celebrado todo ano no dia 5 de agosto.<br><br>P: Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Aniversario da Paraiba?<br>R: Nos feriados, a demanda costuma ser maior, então é uma boa ideia adquirir sua passagem com antecedência para ter mais opções de horários e preços.",
+        "company_slug": "aniversario-da-paraiba",
+        "faqs": [
+            {
+                "question": "Quais formas de pagamento a Buser aceita?",
+                "answer": "Você pode optar por cartão de crédito, débito, Pix ou boleto, dependendo das opções disponíveis para o trajeto que escolheu."
+            },
+            {
+                "question": "Preciso imprimir o bilhete da minha passagem?",
+                "answer": "Não é necessário. O bilhete é digital e fica disponível no seu e-mail e na sua conta da Buser, podendo ser mostrado diretamente pelo celular no momento do embarque."
+            },
+            {
+                "question": "Como faço para comprar passagem pela Buser para viajar no feriado de Aniversario da Paraiba?",
+                "answer": "Basta acessar o site ou o aplicativo da Buser, procurar seu destino e escolher o horário que mais lhe agrada. Todo o processo de reserva é feito online, sem a necessidade de visitar um guichê."
+            },
+            {
+                "question": "A compra de passagem pela Buser é segura?",
+                "answer": "Sim. A Buser adota um processo de pagamento seguro e mantém a proteção dos dados dos usuários em todas as etapas."
+            },
+            {
+                "question": "Quais são as tradições associadas ao Aniversário da Paraíba?",
+                "answer": "As celebrações do Aniversário da Paraíba incluem eventos culturais e confraternizações que ressaltam a rica cultura e história do estado, prestando homenagem à identidade local."
+            },
+            {
+                "question": "Quando é comemorado o feriado de Aniversário da Paraíba?",
+                "answer": "O feriado de Aniversário da Paraíba é celebrado todo ano no dia 5 de agosto."
+            },
+            {
+                "question": "Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Aniversario da Paraiba?",
+                "answer": "Nos feriados, a demanda costuma ser maior, então é uma boa ideia adquirir sua passagem com antecedência para ter mais opções de horários e preços."
+            }
+        ]
+    },
+    {
+        "id": "thomas-15",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/aniversario-da-cidade-de-goias",
+        "conteudo_gerado": "P: Quais são as tradições associadas ao feriado de Aniversário da Cidade de Goiás?<br>R: Durante o feriado, a cidade se enche de vida com festividades que incluem eventos culturais, shows e atividades que celebram a história e a cultura local, reunindo tanto os moradores quanto os visitantes.<br><br>P: Quando ocorre o feriado de Aniversário da Cidade de Goiás?<br>R: O feriado de Aniversário da Cidade de Goiás é celebrado no dia 5 de julho.<br><br>P: Quais formas de pagamento a Buser aceita?<br>R: Você pode optar por pagar com cartão de crédito, débito, Pix ou boleto, dependendo das opções disponíveis para a rota que você escolher.<br><br>P: Preciso imprimir o bilhete da minha passagem?<br>R: Não, você não precisa. O bilhete é digital e fica disponível no seu e-mail e na sua conta da Buser, podendo ser apresentado diretamente pelo celular no momento do embarque.<br><br>P: Posso cancelar minha passagem se eu mudar meus planos para o feriado de Aniversario da Cidade de Goias?<br>R: Sim, a Buser oferece a possibilidade de cancelar sem custo, diretamente pelo site ou aplicativo, respeitando o prazo estabelecido para a tarifa que você escolheu.<br><br>P: As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?<br>R: Sim, a Buser dispõe de poltronas reclináveis projetadas para tornar as viagens mais longas, como as durante feriados prolongados, mais agradáveis.<br><br>P: Como recebo a confirmação da minha reserva?<br>R: Assim que o pagamento é aprovado, você recebe a confirmação por e-mail e o bilhete já fica acessível na sua conta da Buser.",
+        "company_slug": "aniversario-da-cidade-de-goias",
+        "faqs": [
+            {
+                "question": "Quais são as tradições associadas ao feriado de Aniversário da Cidade de Goiás?",
+                "answer": "Durante o feriado, a cidade se enche de vida com festividades que incluem eventos culturais, shows e atividades que celebram a história e a cultura local, reunindo tanto os moradores quanto os visitantes."
+            },
+            {
+                "question": "Quando ocorre o feriado de Aniversário da Cidade de Goiás?",
+                "answer": "O feriado de Aniversário da Cidade de Goiás é celebrado no dia 5 de julho."
+            },
+            {
+                "question": "Quais formas de pagamento a Buser aceita?",
+                "answer": "Você pode optar por pagar com cartão de crédito, débito, Pix ou boleto, dependendo das opções disponíveis para a rota que você escolher."
+            },
+            {
+                "question": "Preciso imprimir o bilhete da minha passagem?",
+                "answer": "Não, você não precisa. O bilhete é digital e fica disponível no seu e-mail e na sua conta da Buser, podendo ser apresentado diretamente pelo celular no momento do embarque."
+            },
+            {
+                "question": "Posso cancelar minha passagem se eu mudar meus planos para o feriado de Aniversario da Cidade de Goias?",
+                "answer": "Sim, a Buser oferece a possibilidade de cancelar sem custo, diretamente pelo site ou aplicativo, respeitando o prazo estabelecido para a tarifa que você escolheu."
+            },
+            {
+                "question": "As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?",
+                "answer": "Sim, a Buser dispõe de poltronas reclináveis projetadas para tornar as viagens mais longas, como as durante feriados prolongados, mais agradáveis."
+            },
+            {
+                "question": "Como recebo a confirmação da minha reserva?",
+                "answer": "Assim que o pagamento é aprovado, você recebe a confirmação por e-mail e o bilhete já fica acessível na sua conta da Buser."
+            }
+        ]
+    },
+    {
+        "id": "thomas-16",
+        "requisitor": "Thomas",
+        "autor": "Thomas",
+        "formato": "FAQ",
+        "tom": "geral",
+        "media_palavras": 100,
+        "palavras_chave": null,
+        "quantidade_perguntas": 7,
+        "tema": "https://www.buser.com.br/feriados/dia-do-servidor-publico",
+        "conteudo_gerado": "P: Quando é comemorado o Dia do Servidor Público?<br>R: O Dia do Servidor Público é celebrado todo ano no dia 28 de outubro.<br><br>P: Como faço para comprar passagem pela Buser para viajar no feriado de Dia do Servidor Publico?<br>R: Você pode acessar o site ou o aplicativo da Buser, procurar seu destino e escolher o horário que preferir. O processo de reserva é totalmente online, sem a necessidade de ir a um guichê.<br><br>P: As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?<br>R: Sim, a Buser oferece poltronas reclináveis projetadas para garantir mais conforto em viagens longas, como as que acontecem em feriados prolongados.<br><br>P: Preciso imprimir o bilhete da minha passagem?<br>R: Não é necessário. O bilhete é digital e fica disponível no seu e-mail e na sua conta da Buser, podendo ser apresentado diretamente pelo celular no momento do embarque.<br><br>P: Como recebo a confirmação da minha reserva?<br>R: Assim que o pagamento é aprovado, você recebe um e-mail com a confirmação e o bilhete já fica acessível na sua conta da Buser.<br><br>P: Qual é o significado do Dia do Servidor Público?<br>R: Essa data é uma oportunidade para destacar a importância dos profissionais que atuam no setor público, promovendo a valorização e o reconhecimento de suas contribuições à sociedade.<br><br>P: Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Dia do Servidor Publico?<br>R: Em feriados, a demanda costuma ser maior, então é uma boa ideia adquirir sua passagem com antecedência para ter mais opções de horários e preços.",
+        "company_slug": "dia-do-servidor-publico",
+        "faqs": [
+            {
+                "question": "Quando é comemorado o Dia do Servidor Público?",
+                "answer": "O Dia do Servidor Público é celebrado todo ano no dia 28 de outubro."
+            },
+            {
+                "question": "Como faço para comprar passagem pela Buser para viajar no feriado de Dia do Servidor Publico?",
+                "answer": "Você pode acessar o site ou o aplicativo da Buser, procurar seu destino e escolher o horário que preferir. O processo de reserva é totalmente online, sem a necessidade de ir a um guichê."
+            },
+            {
+                "question": "As poltronas dos ônibus da Buser são confortáveis para uma viagem mais longa no feriado?",
+                "answer": "Sim, a Buser oferece poltronas reclináveis projetadas para garantir mais conforto em viagens longas, como as que acontecem em feriados prolongados."
+            },
+            {
+                "question": "Preciso imprimir o bilhete da minha passagem?",
+                "answer": "Não é necessário. O bilhete é digital e fica disponível no seu e-mail e na sua conta da Buser, podendo ser apresentado diretamente pelo celular no momento do embarque."
+            },
+            {
+                "question": "Como recebo a confirmação da minha reserva?",
+                "answer": "Assim que o pagamento é aprovado, você recebe um e-mail com a confirmação e o bilhete já fica acessível na sua conta da Buser."
+            },
+            {
+                "question": "Qual é o significado do Dia do Servidor Público?",
+                "answer": "Essa data é uma oportunidade para destacar a importância dos profissionais que atuam no setor público, promovendo a valorização e o reconhecimento de suas contribuições à sociedade."
+            },
+            {
+                "question": "Com quanto tempo de antecedência devo comprar minha passagem para o feriado de Dia do Servidor Publico?",
+                "answer": "Em feriados, a demanda costuma ser maior, então é uma boa ideia adquirir sua passagem com antecedência para ter mais opções de horários e preços."
+            }
+        ]
+    }
+]
