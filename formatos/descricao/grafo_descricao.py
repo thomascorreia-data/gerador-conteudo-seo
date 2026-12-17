@@ -31,7 +31,8 @@ from typing import TypedDict
 from langgraph.graph import StateGraph, END
 from unidecode import unidecode
 
-from interpretador_descricao import classificar_tema, classificar_abrangencia_feriado, obter_mes_dia_fixo_feriado
+from interpretador_descricao import classificar_tema, classificar_abrangencia_feriado
+from buscar_data_feriado import obter_mes_dia_via_busca
 from base_empresas import coletar_empresa
 from base_pontos_turisticos import coletar_ponto_turistico
 from base_cidade import coletando_conteudo
@@ -304,16 +305,18 @@ def no_gerar(state: DescricaoState) -> dict:
         # motivo no docstring de gerar_texto_bruto (data_calculada).
         data = calcular_data_feriado(state["entidade"])
         if data is None:
-            # Não está na tabela verificada (feriado regional/municipal
-            # fora dos grandes nacionais) — pergunta só o mês/dia pro
-            # modelo (fato de calendário) e o ANO/dia-da-semana a gente
-            # calcula aqui, em código. Sem isso, o modelo "inventava" o
-            # ano sozinho e citava anos já passados (ex: "em 2024" citado
-            # num texto gerado em 2026) — mesmo erro de aritmética que
-            # calcular_data_feriado foi criado pra evitar, só que pra
-            # feriados fora da tabela fixa.
+            # Não está na tabela verificada (feriado regional/estadual/
+            # municipal fora dos grandes nacionais) — busca a data real no
+            # Google (SerpApi) em vez de perguntar pro modelo e confiar na
+            # "memória" dele. Testado em massa (~300 feriados de
+            # aniversário de cidade): perguntar direto pro modelo acertava
+            # só ~10-20% das vezes, mesmo com "confiança alta" reportada;
+            # buscar de verdade e extrair do texto encontrado (ver
+            # buscar_data_feriado.py) acertou ~90%+ nos casos retestados.
+            # O ANO/dia-da-semana continuam sempre calculados aqui, em
+            # código, nunca pelo modelo.
             try:
-                info = obter_mes_dia_fixo_feriado(
+                info = obter_mes_dia_via_busca(
                     state["entidade"],
                     cidade=state.get("cidade"),
                     estado=state.get("estado"),
