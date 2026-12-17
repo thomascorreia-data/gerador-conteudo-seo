@@ -177,8 +177,8 @@ def test_no_gerar_feriado_nao_reconhecido_passa_data_calculada_none(monkeypatch)
     # Sem tabela E sem data fixa segundo o modelo -> continua None (nunca
     # inventa), sem fazer chamada de rede de verdade.
     monkeypatch.setattr(
-        "grafo_descricao.obter_mes_dia_fixo_feriado",
-        lambda entidade, cidade=None, estado=None: {"tem_data_fixa": False, "mes": None, "dia": None, "confianca": "baixa"},
+        "grafo_descricao.obter_mes_dia_via_busca",
+        lambda entidade, cidade=None, estado=None: {"tem_data_fixa": False, "mes": None, "dia": None, "fonte_encontrada": False},
     )
 
     recebido = {}
@@ -195,17 +195,18 @@ def test_no_gerar_feriado_nao_reconhecido_passa_data_calculada_none(monkeypatch)
     assert recebido["data_calculada"] is None
 
 
-def test_no_gerar_feriado_fora_da_tabela_usa_mes_dia_do_modelo(monkeypatch):
-    # Caso real que motivou isso: "Santos Reis" (6 de janeiro) não está na
-    # tabela fixa de feriados_datas.py, mas tem data fixa conhecida -- o
-    # modelo informa mês/dia, e o ANO/dia-da-semana são calculados em
-    # código (nunca pelo modelo, que já citou anos passados por conta
-    # própria, ex: "2024" num texto gerado em 2026).
+def test_no_gerar_feriado_fora_da_tabela_usa_mes_dia_da_busca(monkeypatch):
+    # Caso real que motivou isso: "Tratado de Petrópolis" (17 de novembro)
+    # não está na tabela fixa. Em vez de perguntar pro modelo (memória,
+    # taxa de acerto baixa pra fatos de cauda longa — testado em massa),
+    # busca de verdade no Google (ver buscar_data_feriado.py) e extrai
+    # mês/dia do texto encontrado. O ANO/dia-da-semana continuam sempre
+    # calculados em código, nunca pelo modelo.
     import datetime
     monkeypatch.setattr("grafo_descricao.calcular_data_feriado", lambda entidade: None)
     monkeypatch.setattr(
-        "grafo_descricao.obter_mes_dia_fixo_feriado",
-        lambda entidade, cidade=None, estado=None: {"tem_data_fixa": True, "mes": 1, "dia": 6, "confianca": "alta"},
+        "grafo_descricao.obter_mes_dia_via_busca",
+        lambda entidade, cidade=None, estado=None: {"tem_data_fixa": True, "mes": 11, "dia": 17, "fonte_encontrada": True},
     )
     monkeypatch.setattr(
         "grafo_descricao.calcular_proxima_ocorrencia",
@@ -231,7 +232,7 @@ def test_no_gerar_feriado_erro_ao_obter_mes_dia_nao_trava_geracao(monkeypatch):
 
     def _explode(entidade, cidade=None, estado=None):
         raise Exception("falha de rede")
-    monkeypatch.setattr("grafo_descricao.obter_mes_dia_fixo_feriado", _explode)
+    monkeypatch.setattr("grafo_descricao.obter_mes_dia_via_busca", _explode)
 
     recebido = {}
 
